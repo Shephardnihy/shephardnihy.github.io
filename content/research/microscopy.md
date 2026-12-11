@@ -1,9 +1,12 @@
 ---
-title: "Colletion of Micrographs"
+title: "Collection of Micrographs"
 date: 2024-03-17
-type: "gallery"
+weight: 1
+description: Electron micrographs, diffraction patterns, and 4D-STEM reconstructions.
+aliases:
+  - /gallery/tem/
 thumbnailImagePosition: left
-thumbnailImage:  
+thumbnailImage: https://res.cloudinary.com/dy546o9j1/image/upload/v1710641922/Microscopy/FeSi111_dxcibp.jpg
 gallery:
 - https://res.cloudinary.com/dy546o9j1/image/upload/v1710641922/Microscopy/FeSi111_dxcibp.jpg "Cubic B20-type chiral magnet FeSi along [111] zone axis."
 - https://res.cloudinary.com/dy546o9j1/image/upload/v1710641922/Microscopy/VSe2_80kV_filtered_bedft2.jpg "2D Van der Waals material VSe<sub>2</sub>"

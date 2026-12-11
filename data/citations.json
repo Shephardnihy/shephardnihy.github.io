@@ -1,0 +1,4316 @@
+{
+  "retrieved": "2026-12-11",
+  "totalTargets": 31,
+  "unmappedWorks": 3,
+  "locations": [
+    {
+      "code": "US",
+      "name": "United States",
+      "lon": -97.48,
+      "lat": 39.54,
+      "count": 137
+    },
+    {
+      "code": "CN",
+      "name": "China",
+      "lon": 106.34,
+      "lat": 32.5,
+      "count": 121
+    },
+    {
+      "code": "DE",
+      "name": "Germany",
+      "lon": 9.68,
+      "lat": 50.96,
+      "count": 29
+    },
+    {
+      "code": "JP",
+      "name": "Japan",
+      "lon": 138.44,
+      "lat": 36.14,
+      "count": 28
+    },
+    {
+      "code": "KR",
+      "name": "South Korea",
+      "lon": 128.13,
+      "lat": 36.38,
+      "count": 18
+    },
+    {
+      "code": "GB",
+      "name": "United Kingdom",
+      "lon": -2.12,
+      "lat": 54.4,
+      "count": 15
+    },
+    {
+      "code": "HK",
+      "name": "Hong Kong",
+      "lon": 114.17,
+      "lat": 22.32,
+      "count": 13
+    },
+    {
+      "code": "FR",
+      "name": "France",
+      "lon": 2.55,
+      "lat": 46.7,
+      "count": 12
+    },
+    {
+      "code": "SG",
+      "name": "Singapore",
+      "lon": 103.82,
+      "lat": 1.35,
+      "count": 12
+    },
+    {
+      "code": "AU",
+      "name": "Australia",
+      "lon": 134.05,
+      "lat": -24.13,
+      "count": 11
+    },
+    {
+      "code": "CA",
+      "name": "Canada",
+      "lon": -101.91,
+      "lat": 60.32,
+      "count": 9
+    },
+    {
+      "code": "ES",
+      "name": "Spain",
+      "lon": -3.46,
+      "lat": 40.09,
+      "count": 8
+    },
+    {
+      "code": "CH",
+      "name": "Switzerland",
+      "lon": 7.46,
+      "lat": 46.72,
+      "count": 7
+    },
+    {
+      "code": "BE",
+      "name": "Belgium",
+      "lon": 4.8,
+      "lat": 50.79,
+      "count": 6
+    },
+    {
+      "code": "BR",
+      "name": "Brazil",
+      "lon": -49.56,
+      "lat": -12.1,
+      "count": 6
+    },
+    {
+      "code": "IN",
+      "name": "India",
+      "lon": 79.36,
+      "lat": 22.69,
+      "count": 6
+    },
+    {
+      "code": "NL",
+      "name": "Netherlands",
+      "lon": 5.61,
+      "lat": 52.42,
+      "count": 6
+    },
+    {
+      "code": "SE",
+      "name": "Sweden",
+      "lon": 19.02,
+      "lat": 65.86,
+      "count": 6
+    },
+    {
+      "code": "CZ",
+      "name": "Czech Republic",
+      "lon": 15.38,
+      "lat": 49.88,
+      "count": 3
+    },
+    {
+      "code": "DK",
+      "name": "Denmark",
+      "lon": 9.02,
+      "lat": 55.97,
+      "count": 3
+    },
+    {
+      "code": "RU",
+      "name": "Russian Federation",
+      "lon": 44.69,
+      "lat": 58.25,
+      "count": 3
+    },
+    {
+      "code": "TW",
+      "name": "Taiwan",
+      "lon": 120.87,
+      "lat": 23.65,
+      "count": 3
+    },
+    {
+      "code": "AT",
+      "name": "Austria",
+      "lon": 14.13,
+      "lat": 47.52,
+      "count": 2
+    },
+    {
+      "code": "IL",
+      "name": "Israel",
+      "lon": 34.85,
+      "lat": 30.91,
+      "count": 2
+    },
+    {
+      "code": "TR",
+      "name": "Turkey",
+      "lon": 34.51,
+      "lat": 39.35,
+      "count": 2
+    },
+    {
+      "code": "BD",
+      "name": "Bangladesh",
+      "lon": 89.68,
+      "lat": 24.21,
+      "count": 1
+    },
+    {
+      "code": "BY",
+      "name": "Belarus",
+      "lon": 28.42,
+      "lat": 53.82,
+      "count": 1
+    },
+    {
+      "code": "CL",
+      "name": "Chile",
+      "lon": -72.32,
+      "lat": -38.15,
+      "count": 1
+    },
+    {
+      "code": "EG",
+      "name": "Egypt",
+      "lon": 29.45,
+      "lat": 26.19,
+      "count": 1
+    },
+    {
+      "code": "EE",
+      "name": "Estonia",
+      "lon": 25.87,
+      "lat": 58.72,
+      "count": 1
+    },
+    {
+      "code": "GR",
+      "name": "Greece",
+      "lon": 21.73,
+      "lat": 39.49,
+      "count": 1
+    },
+    {
+      "code": "ID",
+      "name": "Indonesia",
+      "lon": 101.89,
+      "lat": -0.95,
+      "count": 1
+    },
+    {
+      "code": "IT",
+      "name": "Italy",
+      "lon": 11.08,
+      "lat": 44.73,
+      "count": 1
+    },
+    {
+      "code": "LU",
+      "name": "Luxembourg",
+      "lon": 6.08,
+      "lat": 49.73,
+      "count": 1
+    },
+    {
+      "code": "NG",
+      "name": "Nigeria",
+      "lon": 7.5,
+      "lat": 9.44,
+      "count": 1
+    },
+    {
+      "code": "PK",
+      "name": "Pakistan",
+      "lon": 68.55,
+      "lat": 29.33,
+      "count": 1
+    },
+    {
+      "code": "PL",
+      "name": "Poland",
+      "lon": 19.49,
+      "lat": 51.99,
+      "count": 1
+    },
+    {
+      "code": "RO",
+      "name": "Romania",
+      "lon": 24.97,
+      "lat": 45.73,
+      "count": 1
+    },
+    {
+      "code": "SK",
+      "name": "Slovakia",
+      "lon": 19.05,
+      "lat": 48.73,
+      "count": 1
+    },
+    {
+      "code": "ZA",
+      "name": "South Africa",
+      "lon": 23.67,
+      "lat": -29.71,
+      "count": 1
+    },
+    {
+      "code": "TZ",
+      "name": "Tanzania",
+      "lon": 34.96,
+      "lat": -6.05,
+      "count": 1
+    },
+    {
+      "code": "UA",
+      "name": "Ukraine",
+      "lon": 32.14,
+      "lat": 49.72,
+      "count": 1
+    },
+    {
+      "code": "VN",
+      "name": "Vietnam",
+      "lon": 105.39,
+      "lat": 21.72,
+      "count": 1
+    }
+  ],
+  "targets": [
+    {
+      "id": "W7171402033",
+      "title": "Advancing Liquid Helium Electron Microscopy for Quantum Materials",
+      "count": 1
+    },
+    {
+      "id": "W7171407598",
+      "title": "Atomistic Insights into Magnetostriction Enhancement in Boron-doped Fe80Ga20 Thin Film",
+      "count": 0
+    },
+    {
+      "id": "W7117324798",
+      "title": "Mesoscale Magnetostructural Phase Separation in Fe‐deficient Fe5GeTe2",
+      "count": 9
+    },
+    {
+      "id": "W7171434117",
+      "title": "Revealing Symmetry-Breaking CDW Domains in LuNb6Sn6 by Liquid Helium Cryogenic 4D-STEM",
+      "count": 0
+    },
+    {
+      "id": "W7171429931",
+      "title": "Sub-Angstrom TEM by Ultra-Cold Liquid Helium Multiplatform Sample Holder",
+      "count": 0
+    },
+    {
+      "id": "W7241600773",
+      "title": "Topologically compensated polar skyrmions in twisted oxide membranes",
+      "count": 0
+    },
+    {
+      "id": "W4412461231",
+      "title": "Controllable doping for tunable and multimodal emission in ZnS-based mechanoluminescent nanocrystals",
+      "count": 13
+    },
+    {
+      "id": "W4416594254",
+      "title": "Incommensurate transverse peierls transition and signature of chiral charge density wave in EuAl4",
+      "count": 18
+    },
+    {
+      "id": "W4414413756",
+      "title": "Magnetic Phase Diagram of 2D Magnet Fe5–x GeTe2 Revealed by Cryogenic Lorentz 4D-STEM",
+      "count": 5
+    },
+    {
+      "id": "W4412631094",
+      "title": "Magnetostriction and temperature dependent Gilbert damping in boron doped Fe 80 Ga 20 thin films",
+      "count": 7
+    },
+    {
+      "id": "W4408932840",
+      "title": "Quantitative phase retrieval and characterization of magnetic nanostructures via Lorentz (scanning) transmission electron microscopy",
+      "count": 2
+    },
+    {
+      "id": "W4393161921",
+      "title": "4D-STEM mapping of nanocrystal reaction dynamics and heterogeneity in a graphene liquid cell",
+      "count": 32
+    },
+    {
+      "id": "W4401005466",
+      "title": "Evaluation of Phase Reconstruction Techniques in Quantitatively Analyzing Nanoscale Magnetic Materials",
+      "count": 0
+    },
+    {
+      "id": "W4401006734",
+      "title": "Integration of Machine-Learned Force Fields for Phonon DOS in Nanoscale Heterostructures",
+      "count": 1
+    },
+    {
+      "id": "W4396746858",
+      "title": "Nonequivalent atomic vibrations at interfaces in a polar superlattice",
+      "count": 26
+    },
+    {
+      "id": "W4401005709",
+      "title": "Probing Structural and Chemical Short-Range Ordering in Fe5-xGeTe2 using 4D-STEM and EELS",
+      "count": 0
+    },
+    {
+      "id": "W4403888133",
+      "title": "Real-space visualization of atomic displacements in a long-wavelength charge density wave using cryogenic 4D-STEM",
+      "count": 14
+    },
+    {
+      "id": "W4401005751",
+      "title": "Understanding Phase Transitions in 2D van der Waals Materials via Atomic-Scale Cryogenic STEM",
+      "count": 0
+    },
+    {
+      "id": "W4385073245",
+      "title": "Electron microscopy of electrochemical degradation in energy materials across multiple length scales: challenges and opportunities",
+      "count": 1
+    },
+    {
+      "id": "W4385071777",
+      "title": "Extending 4D-STEM to Defect and Short-range Ordering Analysis: Principles, Methodology and Applications",
+      "count": 2
+    },
+    {
+      "id": "W4323980256",
+      "title": "Fluctuation cepstral scanning transmission electron microscopy of mixed-phase amorphous materials",
+      "count": 13
+    },
+    {
+      "id": "W4385072883",
+      "title": "Fluctuation component analysis-based K-means clustering in 4D-STEM of heterogeneous materials",
+      "count": 3
+    },
+    {
+      "id": "W4385055330",
+      "title": "Imaging Modulated Structure in EuAl4 using Cryogenic 4D-STEM",
+      "count": 0
+    },
+    {
+      "id": "W4385753749",
+      "title": "Quantifying atomically dispersed catalysts using deep learning assisted microscopy",
+      "count": 31
+    },
+    {
+      "id": "W4321375092",
+      "title": "Selective Catalytic Behavior Induced by Crystal‐Phase Transformation in Well‐Defined Bimetallic Pt‐Sn Nanocrystals",
+      "count": 17
+    },
+    {
+      "id": "W4308194811",
+      "title": "Data-driven electron-diffraction approach reveals local short-range ordering in CrCoNi with ordering effects",
+      "count": 120
+    },
+    {
+      "id": "W4286698090",
+      "title": "Fluctuation Cepstral STEM for Imaging Disordered Materials",
+      "count": 1
+    },
+    {
+      "id": "W4286471596",
+      "title": "Optimizing STEM Imaging Conditions Towards Reliable Representation of Single Atom Catalysts",
+      "count": 0
+    },
+    {
+      "id": "W3190289878",
+      "title": "Compressed Sensing Inspired Line Feature Detection for In-Situ Transmission Electron Microscopy",
+      "count": 0
+    }
+  ],
+  "works": [
+    {
+      "title": "4DMulti: automated multicomponent identification at complex material interfaces",
+      "year": 2026,
+      "publication": "https://doi.org/10.48550/arxiv.2609.14348",
+      "source": "https://openalex.org/W7213359983",
+      "countries": [
+        "CN"
+      ],
+      "targets": [
+        "W4323980256"
+      ]
+    },
+    {
+      "title": "5D-STEM Mapping of Crystalline Orientation and Assembly Dynamics of Gold Nanostructures in Liquid Phase",
+      "year": 2026,
+      "publication": "https://doi.org/10.1093/mam/ozag053.711",
+      "source": "https://openalex.org/W7171349789",
+      "countries": [
+        "DK",
+        "US"
+      ],
+      "targets": [
+        "W4393161921"
+      ]
+    },
+    {
+      "title": "5D-STEM of energy materials: Recording real and reciprocal space dynamics via in situ 4D-STEM",
+      "year": 2026,
+      "publication": "https://doi.org/10.1557/s43579-026-01009-7",
+      "source": "https://openalex.org/W7168275675",
+      "countries": [
+        "US"
+      ],
+      "targets": [
+        "W4393161921"
+      ]
+    },
+    {
+      "title": "5DSTEM of Liquid-Phase Nanocrystal Growth Bridges Ensemble Kinetics and Nanoscale Dynamics",
+      "year": 2026,
+      "publication": "https://doi.org/10.1021/acsnano.6c18952",
+      "source": "https://openalex.org/W7214118439",
+      "countries": [
+        "US"
+      ],
+      "targets": [
+        "W4393161921"
+      ]
+    },
+    {
+      "title": "A comprehensive first-principles study of the effects of the exchange-correlation functional and magnetism on defect and diffusion properties of the CoCrNi medium-entropy alloy",
+      "year": 2026,
+      "publication": "https://doi.org/10.1016/j.mtcomm.2025.114609",
+      "source": "https://openalex.org/W7118093745",
+      "countries": [
+        "US"
+      ],
+      "targets": [
+        "W4308194811"
+      ]
+    },
+    {
+      "title": "A novel two-step thermomechanical process for an L12-strengthened multi-principal element alloy to significantly enhance ductility while maintaining high strength at different temperatures",
+      "year": 2026,
+      "publication": "https://doi.org/10.1016/j.jallcom.2026.186069",
+      "source": "https://openalex.org/W7119464921",
+      "countries": [
+        "CN"
+      ],
+      "targets": [
+        "W4308194811"
+      ]
+    },
+    {
+      "title": "A Transformer-based Model for Rapid Microstructure Inference from Four-Dimensional Scanning Transmission Electron Microscopy Data",
+      "year": 2026,
+      "publication": "https://doi.org/10.48550/arxiv.2602.12420",
+      "source": "https://openalex.org/W7129057735",
+      "countries": [
+        "US"
+      ],
+      "targets": [
+        "W4393161921"
+      ]
+    },
+    {
+      "title": "Accelerating sustainable energy storage and conversion with AI and ML: A perspective on emerging directions",
+      "year": 2026,
+      "publication": "https://doi.org/10.1557/s43581-026-00171-8",
+      "source": "https://openalex.org/W7225172466",
+      "countries": [
+        "DE",
+        "GB",
+        "US"
+      ],
+      "targets": [
+        "W4385753749"
+      ]
+    },
+    {
+      "title": "Advanced quantifying and tuning short-range order parameters in alloys: a review",
+      "year": 2026,
+      "publication": "https://doi.org/10.1140/epjp/s13360-026-08252-w",
+      "source": "https://openalex.org/W7211989457",
+      "countries": [
+        "RO"
+      ],
+      "targets": [
+        "W4308194811"
+      ]
+    },
+    {
+      "title": "Advances and opportunities in in-situ/operando transmission electron microscopy",
+      "year": 2026,
+      "publication": "https://doi.org/10.1557/s43578-026-01885-8",
+      "source": "https://openalex.org/W7164556089",
+      "countries": [
+        "US"
+      ],
+      "targets": [
+        "W4393161921"
+      ]
+    },
+    {
+      "title": "Advances in 4D-STEM-Based Lattice Strain Analysis: Applications in Metallic Materials and Methodological Developments",
+      "year": 2026,
+      "publication": "https://doi.org/10.3390/ma19224843",
+      "source": "https://openalex.org/W7233950031",
+      "countries": [
+        "CN"
+      ],
+      "targets": [
+        "W4308194811"
+      ]
+    },
+    {
+      "title": "Advances in Computational and Experimental Approaches to Chemical Short‐Range Order Formation in Multi‐Principal Element Alloys",
+      "year": 2026,
+      "publication": "https://doi.org/10.1002/advs.77057",
+      "source": "https://openalex.org/W7196975768",
+      "countries": [
+        "US"
+      ],
+      "targets": [
+        "W4308194811"
+      ]
+    },
+    {
+      "title": "Advancing Liquid Helium Electron Microscopy for Quantum Materials",
+      "year": 2026,
+      "publication": "https://doi.org/10.1093/mam/ozag053.771",
+      "source": "https://openalex.org/W7171402033",
+      "countries": [
+        "CA",
+        "US"
+      ],
+      "targets": [
+        "W7117324798"
+      ]
+    },
+    {
+      "title": "AI-Assisted Electron Microscopy in Structure–Performance Analysis of Advanced Catalysts: From Atomic Resolution to Statistical Significance",
+      "year": 2026,
+      "publication": "https://doi.org/10.1021/acs.nanolett.6c02101",
+      "source": "https://openalex.org/W7167462863",
+      "countries": [
+        "CN"
+      ],
+      "targets": [
+        "W4385753749"
+      ]
+    },
+    {
+      "title": "Anomalous charge density wave in a two-dimensional superatomic superconductor",
+      "year": 2026,
+      "publication": "https://doi.org/10.1038/s41467-026-75635-z",
+      "source": "https://openalex.org/W7170035451",
+      "countries": [
+        "CN",
+        "HK"
+      ],
+      "targets": [
+        "W4416594254",
+        "W4403888133"
+      ]
+    },
+    {
+      "title": "Aqueous synthesis of Au, Ag, Pd, and Pt nanostructures: linking precursor speciation, reduction kinetics, and morphology",
+      "year": 2026,
+      "publication": "https://doi.org/10.1007/s11696-026-06032-5",
+      "source": "https://openalex.org/W7225991390",
+      "countries": [
+        "CN"
+      ],
+      "targets": [
+        "W4393161921"
+      ]
+    },
+    {
+      "title": "Atomic scale probing and engineering of interface phonons",
+      "year": 2026,
+      "publication": "https://doi.org/10.1088/1674-4926/26020034",
+      "source": "https://openalex.org/W7247669756",
+      "countries": [
+        "CN"
+      ],
+      "targets": [
+        "W4396746858"
+      ]
+    },
+    {
+      "title": "Atomic Structure Modulations in Ion-Exchanged Hydroxyapatite Investigated by HRTEM and Single Image Denoising",
+      "year": 2026,
+      "publication": "https://doi.org/10.1021/acs.nanolett.5c06520",
+      "source": "https://openalex.org/W7125777437",
+      "countries": [
+        "KR"
+      ],
+      "targets": [
+        "W4393161921"
+      ]
+    },
+    {
+      "title": "Atomic-Resolution Mapping of Electric Fields and Strain across Single-Crystalline/Amorphous Interfaces",
+      "year": 2026,
+      "publication": "https://doi.org/10.1021/acs.nanolett.6c01302",
+      "source": "https://openalex.org/W7165002053",
+      "countries": [
+        "BY",
+        "CN",
+        "GB"
+      ],
+      "targets": [
+        "W4393161921"
+      ]
+    },
+    {
+      "title": "Atomic‐Scale Interface Phonon Engineering for Thermal Management: An Electron Microscopy Review",
+      "year": 2026,
+      "publication": "https://doi.org/10.1002/adfm.75546",
+      "source": "https://openalex.org/W7119470164",
+      "countries": [
+        "CN"
+      ],
+      "targets": [
+        "W4396746858"
+      ]
+    },
+    {
+      "title": "Atomistic Insights into Magnetostriction Enhancement in Boron-doped Fe80Ga20 Thin Film",
+      "year": 2026,
+      "publication": "https://doi.org/10.1093/mam/ozag053.791",
+      "source": "https://openalex.org/W7171407598",
+      "countries": [
+        "AU",
+        "US"
+      ],
+      "targets": [
+        "W4412631094",
+        "W4323980256"
+      ]
+    },
+    {
+      "title": "Biomedical High‐Entropy Alloys: From Composition and Processing to Clinic Implants",
+      "year": 2026,
+      "publication": "https://doi.org/10.1002/adem.71169",
+      "source": "https://openalex.org/W7204496940",
+      "countries": [
+        "CN"
+      ],
+      "targets": [
+        "W4308194811"
+      ]
+    },
+    {
+      "title": "Ca-Fe synergy modulates active oxygen species and enhances coal gasification efficiency",
+      "year": 2026,
+      "publication": "https://doi.org/10.1016/j.fuel.2026.142583",
+      "source": "https://openalex.org/W7243780166",
+      "countries": [
+        "CN"
+      ],
+      "targets": [
+        "W7117324798"
+      ]
+    },
+    {
+      "title": "Can chemical short-range order be transformed into a practical alloy-engineering tool?",
+      "year": 2026,
+      "publication": "https://doi.org/10.1016/j.cossms.2026.101254",
+      "source": "https://openalex.org/W7125167703",
+      "countries": [
+        "CN",
+        "DE",
+        "GB",
+        "US"
+      ],
+      "targets": [
+        "W4308194811"
+      ]
+    },
+    {
+      "title": "Catalyst Development and Design in Propane Dehydrogenation",
+      "year": 2026,
+      "publication": "https://doi.org/10.1007/s40242-026-5294-y",
+      "source": "https://openalex.org/W7124437038",
+      "countries": [
+        "CN"
+      ],
+      "targets": [
+        "W4321375092"
+      ]
+    },
+    {
+      "title": "Cepstral Strain Mapping for Small Pixel-Count Detectors",
+      "year": 2026,
+      "publication": "https://doi.org/10.1093/mam/ozag117",
+      "source": "https://openalex.org/W4417065158",
+      "countries": [
+        "NL",
+        "US"
+      ],
+      "targets": [
+        "W4308194811"
+      ]
+    },
+    {
+      "title": "Characterization of Single Atom Catalysts: Challenges and Pitfalls",
+      "year": 2026,
+      "publication": "https://doi.org/10.1021/bk-2026-1540.ch003",
+      "source": "https://openalex.org/W7242449250",
+      "countries": [
+        "FR"
+      ],
+      "targets": [
+        "W4385753749"
+      ]
+    },
+    {
+      "title": "Chemical short-range order as a design parameter in medium- and high-entropy alloys: From atomic interactions to mechanical and environmental performance",
+      "year": 2026,
+      "publication": "https://doi.org/10.1016/j.jalmes.2026.100279",
+      "source": "https://openalex.org/W7214105360",
+      "countries": [
+        "BD",
+        "US"
+      ],
+      "targets": [
+        "W4308194811"
+      ]
+    },
+    {
+      "title": "Chemical short-range order in complex concentrated alloys (CCAs): a review",
+      "year": 2026,
+      "publication": "https://doi.org/10.1016/j.msea.2026.150558",
+      "source": "https://openalex.org/W7163398495",
+      "countries": [
+        "US"
+      ],
+      "targets": [
+        "W4308194811"
+      ]
+    },
+    {
+      "title": "Chemical short-range order regulates grain-boundary-mediated incipient plasticity in CrCoNi",
+      "year": 2026,
+      "publication": "https://doi.org/10.1016/j.actamat.2026.122978",
+      "source": "https://openalex.org/W7238836465",
+      "countries": [
+        "CN",
+        "HK"
+      ],
+      "targets": [
+        "W4308194811"
+      ]
+    },
+    {
+      "title": "Chemical Vapor Deposition of Ni-doped Iron Germanium Telluride Nanosheets",
+      "year": 2026,
+      "publication": "https://doi.org/10.48550/arxiv.2606.18546",
+      "source": "https://openalex.org/W7165152507",
+      "countries": [
+        "US"
+      ],
+      "targets": [
+        "W7117324798"
+      ]
+    },
+    {
+      "title": "Comparing two isostructural Weyl semimetals with respect to phonon dynamics and resonance phenomena",
+      "year": 2026,
+      "publication": "https://doi.org/10.1016/j.solidstatesciences.2026.108436",
+      "source": "https://openalex.org/W7170215874",
+      "countries": [
+        "DE",
+        "KR",
+        "UA"
+      ],
+      "targets": [
+        "W4416594254"
+      ]
+    },
+    {
+      "title": "Composition-dependent FCC-to-HCP transformation and stress redistribution in metastable CrCoNi alloys revealed by in situ neutron diffraction",
+      "year": 2026,
+      "publication": "https://doi.org/10.1016/j.msea.2026.151200",
+      "source": "https://openalex.org/W7220460525",
+      "countries": [
+        "CN",
+        "HK",
+        "US"
+      ],
+      "targets": [
+        "W4308194811"
+      ]
+    },
+    {
+      "title": "Composition-dependent lattice evolution and magnetic response in La-substituted EuAl4 single crystals",
+      "year": 2026,
+      "publication": "https://doi.org/10.1016/j.intermet.2026.109663",
+      "source": "https://openalex.org/W7225751661",
+      "countries": [
+        "CN"
+      ],
+      "targets": [
+        "W4416594254"
+      ]
+    },
+    {
+      "title": "Comprehensive Raman spectroscopy study of MBE-grown off-stoichiometric van der Waals ferromagnet Fe5-xGeTe2thin film",
+      "year": 2026,
+      "publication": "https://doi.org/10.1016/j.jallcom.2026.191115",
+      "source": "https://openalex.org/W7213554178",
+      "countries": [
+        "ID",
+        "KR",
+        "VN"
+      ],
+      "targets": [
+        "W4414413756"
+      ]
+    },
+    {
+      "title": "Concurrent tunable structural color, luminescence, and afterglow in single ZnS: X@SiO2 spheres via SiO 2 ‐nanoarmor and calcination decoupling collaborative strategy",
+      "year": 2026,
+      "publication": "https://doi.org/10.1002/smo2.70065",
+      "source": "https://openalex.org/W7165793574",
+      "countries": [
+        "CN"
+      ],
+      "targets": [
+        "W4412461231"
+      ]
+    },
+    {
+      "title": "Confinement-Induced Enrichment in Hollow Multishelled Structure for High-Efficiency Ammonia Electrosynthesis",
+      "year": 2026,
+      "publication": "https://doi.org/10.1021/jacs.6c01046",
+      "source": "https://openalex.org/W7140229310",
+      "countries": [
+        "CN"
+      ],
+      "targets": [
+        "W4321375092"
+      ]
+    },
+    {
+      "title": "Correlative microscopy reveals chemical short-range order and native oxide in medium-entropy alloys",
+      "year": 2026,
+      "publication": "https://doi.org/10.1016/j.mattod.2026.103524",
+      "source": "https://openalex.org/W7215034387",
+      "countries": [
+        "CN",
+        "DE",
+        "FR"
+      ],
+      "targets": [
+        "W4308194811"
+      ]
+    },
+    {
+      "title": "Coupled effects of grain Structure, strain Rate, and temperature on the deformation mechanisms of CoCrNi Medium-Entropy Alloy: A Molecular dynamics study",
+      "year": 2026,
+      "publication": "https://doi.org/10.1016/j.engfailanal.2026.111766",
+      "source": "https://openalex.org/W7249595759",
+      "countries": [
+        "KR"
+      ],
+      "targets": [
+        "W4308194811"
+      ]
+    },
+    {
+      "title": "Creating tunable and monochromatic mechanoluminescence of traditional ZnS:Mn via Cd2+ doping",
+      "year": 2026,
+      "publication": "https://doi.org/10.1016/j.ceramint.2026.08.329",
+      "source": "https://openalex.org/W7204040906",
+      "countries": [
+        "CN"
+      ],
+      "targets": [
+        "W4412461231"
+      ]
+    },
+    {
+      "title": "Crystallographic challenges in microscopy of multi-domain spinel materials",
+      "year": 2026,
+      "publication": "https://doi.org/10.1039/d6ta05906f",
+      "source": "https://openalex.org/W7171747384",
+      "countries": [
+        "US"
+      ],
+      "targets": [
+        "W4308194811"
+      ]
+    },
+    {
+      "title": "Curvature mapping of overlapping pores in disordered carbons using scanning electron nanobeam diffraction",
+      "year": 2026,
+      "publication": "https://doi.org/10.1016/j.carbon.2026.122008",
+      "source": "https://openalex.org/W7167792899",
+      "countries": [
+        "AU",
+        "DK"
+      ],
+      "targets": [
+        "W4308194811"
+      ]
+    },
+    {
+      "title": "Cyclic suppression of chemical short-range ordering enhances fatigue resistance via phase transformation in CrCoNi medium-entropy alloy",
+      "year": 2026,
+      "publication": "https://doi.org/10.1016/j.mattod.2026.103374",
+      "source": "https://openalex.org/W7160394813",
+      "countries": [
+        "AU",
+        "CN",
+        "US"
+      ],
+      "targets": [
+        "W4308194811"
+      ]
+    },
+    {
+      "title": "Deep learning–assisted electron microscopy for apparent Z-height mapping of atomically dispersed catalysts",
+      "year": 2026,
+      "publication": "https://doi.org/10.1126/sciadv.aef7673",
+      "source": "https://openalex.org/W7226022949",
+      "countries": [
+        "CN",
+        "SG"
+      ],
+      "targets": [
+        "W4385753749"
+      ]
+    },
+    {
+      "title": "Design, characterization, and dynamic behavior of atomically dispersed Pt catalysts for water splitting and oxygen reduction: From experimental insights to machine-learning-assisted analysis",
+      "year": 2026,
+      "publication": "https://doi.org/10.1063/5.0318678",
+      "source": "https://openalex.org/W7134053990",
+      "countries": [
+        "CN"
+      ],
+      "targets": [
+        "W4385753749"
+      ]
+    },
+    {
+      "title": "Destructive Interference of a Charge Density Wave in the Skyrmion Magnet GdRu2Si2",
+      "year": 2026,
+      "publication": "https://doi.org/10.48550/arxiv.2610.16682",
+      "source": "https://openalex.org/W7221800348",
+      "countries": [
+        "CH",
+        "GB"
+      ],
+      "targets": [
+        "W4416594254"
+      ]
+    },
+    {
+      "title": "Direct Observation of Chemical Short-Range Order in CoCrNi Alloy Using Neutron Diffraction",
+      "year": 2026,
+      "publication": "https://doi.org/10.2139/ssrn.6945419",
+      "source": "https://openalex.org/W7163070201",
+      "countries": [
+        "BR",
+        "FR"
+      ],
+      "targets": [
+        "W4308194811"
+      ]
+    },
+    {
+      "title": "Direct visualization of the existence of surface local chemical order in a high-entropy CoCrFeMnNi alloy",
+      "year": 2026,
+      "publication": "https://doi.org/10.1038/s41467-026-71170-z",
+      "source": "https://openalex.org/W7141877058",
+      "countries": [
+        "TW",
+        "US"
+      ],
+      "targets": [
+        "W4308194811"
+      ]
+    },
+    {
+      "title": "Disagreement between Microscopy, Spectroscopy, and Diffraction as a Source of Mechanistic Insight in Multimodal Materials Intelligence",
+      "year": 2026,
+      "publication": "https://doi.org/10.68159/u368175275",
+      "source": "https://openalex.org/W7242115090",
+      "countries": [
+        "CL",
+        "TR",
+        "TW"
+      ],
+      "targets": [
+        "W4393161921"
+      ]
+    },
+    {
+      "title": "Dislocation-induced ordering as a source of strengthening in refractory multi-principal element alloys",
+      "year": 2026,
+      "publication": "https://doi.org/10.1038/s41524-026-02008-x",
+      "source": "https://openalex.org/W7130533234",
+      "countries": [
+        "CN",
+        "US"
+      ],
+      "targets": [
+        "W4308194811"
+      ]
+    },
+    {
+      "title": "Dual precipitation pathway of lamellar B2–CuPd and ordered β′ phases in a Pd–Ag–Cu alloy: Microstructural evolution and coupled mechanical-electrical response",
+      "year": 2026,
+      "publication": "https://doi.org/10.1016/j.jmrt.2026.07.202",
+      "source": "https://openalex.org/W7170871343",
+      "countries": [
+        "KR"
+      ],
+      "targets": [
+        "W4308194811"
+      ]
+    },
+    {
+      "title": "Dynamic plastic deformation delocalization in FCC solid solution metals",
+      "year": 2026,
+      "publication": "https://doi.org/10.1038/s41467-026-69046-3",
+      "source": "https://openalex.org/W7127132316",
+      "countries": [
+        "CZ",
+        "DE",
+        "US"
+      ],
+      "targets": [
+        "W4308194811"
+      ]
+    },
+    {
+      "title": "Each Grain Different in Its Own Way: Size‐Dependent Pseudosymmetry in Fivefold Twinned Nanoparticles Mapped by 4D‐STEM",
+      "year": 2026,
+      "publication": "https://doi.org/10.1002/adma.202521658",
+      "source": "https://openalex.org/W7154563642",
+      "countries": [
+        "AU",
+        "US"
+      ],
+      "targets": [
+        "W4393161921"
+      ]
+    },
+    {
+      "title": "Effect of beam offset on the microstructure and mechanical properties of electron beam welded joints between Ta and GH4169 alloy",
+      "year": 2026,
+      "publication": "https://doi.org/10.1016/j.msea.2026.150466",
+      "source": "https://openalex.org/W7162335768",
+      "countries": [
+        "CN"
+      ],
+      "targets": [
+        "W4308194811"
+      ]
+    },
+    {
+      "title": "Effect of H2 co-feeding on surface species evolution and restructuring in long-chain alkane dehydrogenation",
+      "year": 2026,
+      "publication": "https://doi.org/10.1016/j.cej.2026.176409",
+      "source": "https://openalex.org/W7154846908",
+      "countries": [
+        "CN"
+      ],
+      "targets": [
+        "W4321375092"
+      ]
+    },
+    {
+      "title": "Effect of uniaxial stress on helimagnetic phases in the square-lattice itinerant magnet EuAl 4",
+      "year": 2026,
+      "publication": "https://doi.org/10.1103/frqw-vng9",
+      "source": "https://openalex.org/W7130429382",
+      "countries": [
+        "JP"
+      ],
+      "targets": [
+        "W4403888133"
+      ]
+    },
+    {
+      "title": "Effects of composition and heat treatment on the microstructure evolution and mechanical behavior of lightweight refractory high-/medium-entropy alloys: a review",
+      "year": 2026,
+      "publication": "https://doi.org/10.1080/10408436.2026.2735818",
+      "source": "https://openalex.org/W7220858608",
+      "countries": [
+        "CN"
+      ],
+      "targets": [
+        "W4308194811"
+      ]
+    },
+    {
+      "title": "Efficient large-scale STEM-EELS simulations with torched-TACAW",
+      "year": 2026,
+      "publication": "https://doi.org/10.1016/j.ultramic.2026.114461",
+      "source": "https://openalex.org/W7167249022",
+      "countries": [
+        "SE",
+        "US"
+      ],
+      "targets": [
+        "W4396746858"
+      ]
+    },
+    {
+      "title": "Electron Energy-Loss Spectroscopy in Electron Microscopy with Ultrahigh Energy Resolution: Instrumentation and Methodology",
+      "year": 2026,
+      "publication": "https://doi.org/10.1016/j.asi.2026.100055",
+      "source": "https://openalex.org/W7237028290",
+      "countries": [
+        "CN"
+      ],
+      "targets": [
+        "W4396746858"
+      ]
+    },
+    {
+      "title": "Electron–phonon coupling and symmetry breaking in superconducting oxide interfaces near ferroelectric quantum criticality",
+      "year": 2026,
+      "publication": "https://doi.org/10.1038/s41563-026-02647-x",
+      "source": "https://openalex.org/W7166768232",
+      "countries": [
+        "BE",
+        "CN",
+        "ES",
+        "FR",
+        "SE"
+      ],
+      "targets": [
+        "W4396746858"
+      ]
+    },
+    {
+      "title": "Elinvar Materials: Recent Progress and Challenges",
+      "year": 2026,
+      "publication": "https://doi.org/10.1002/adem.202502210",
+      "source": "https://openalex.org/W7134183916",
+      "countries": [
+        "CN",
+        "HK"
+      ],
+      "targets": [
+        "W4308194811"
+      ]
+    },
+    {
+      "title": "Emulsion-Assisted Phase Transfer of Colloidal Nanomaterials: A Versatile and Reversible Strategy",
+      "year": 2026,
+      "publication": "https://doi.org/10.1021/acsnanoscienceau.6c00183",
+      "source": "https://openalex.org/W7244708843",
+      "countries": [
+        "GB",
+        "GR",
+        "US"
+      ],
+      "targets": [
+        "W4412461231"
+      ]
+    },
+    {
+      "title": "Evidence for Distributed Fault Energetics and Their Impact on Deformation in a Chemically Complex Alloy",
+      "year": 2026,
+      "publication": "https://doi.org/10.48550/arxiv.2609.36780",
+      "source": "https://openalex.org/W7214896723",
+      "countries": [
+        "AU",
+        "CN",
+        "JP",
+        "US"
+      ],
+      "targets": [
+        "W4308194811"
+      ]
+    },
+    {
+      "title": "Excellent magnetocaloric properties of Fe5-xGeTe2 vdW magnet",
+      "year": 2026,
+      "publication": "https://doi.org/10.1016/j.nanoen.2026.112696",
+      "source": "https://openalex.org/W7247727472",
+      "countries": [
+        "CN"
+      ],
+      "targets": [
+        "W7117324798"
+      ]
+    },
+    {
+      "title": "Field‐Programmable Multichannel Magnetoacoustic RF Routing via Multimode Magnon–Phonon Coupling for Full‐Duplex Radio Front‐Ends",
+      "year": 2026,
+      "publication": "https://doi.org/10.1002/adma.75791",
+      "source": "https://openalex.org/W7241674414",
+      "countries": [
+        "CA",
+        "US"
+      ],
+      "targets": [
+        "W4412631094"
+      ]
+    },
+    {
+      "title": "Fine Tuning of Photoluminescence Characteristics of Al2O3-doped TiO2:ZnO Nanocomposites Synthesized by Pulsed-Laser Deposition",
+      "year": 2026,
+      "publication": "https://openalex.org/W7222309448",
+      "source": "https://openalex.org/W7222309448",
+      "countries": [
+        "EG"
+      ],
+      "targets": [
+        "W4403888133"
+      ]
+    },
+    {
+      "title": "Fluctuation-Cepstral Analysis of Structural Heterogeneity in Al/AlOx/Al Josephson Junctions",
+      "year": 2026,
+      "publication": "https://doi.org/10.1093/mam/ozag053.789",
+      "source": "https://openalex.org/W7171442230",
+      "countries": [
+        "US"
+      ],
+      "targets": [
+        "W4323980256"
+      ]
+    },
+    {
+      "title": "Fluorine-for-Hydrogen Substitution: A Chemical “Butterfly Effect” on Phase Transition, Dielectric, and Magnetic Behaviors",
+      "year": 2026,
+      "publication": "https://doi.org/10.1021/acs.inorgchem.6c03727",
+      "source": "https://openalex.org/W7214994782",
+      "countries": [
+        "CN"
+      ],
+      "targets": [
+        "W4416594254"
+      ]
+    },
+    {
+      "title": "From Data to Discovery: Crafting Data‐Driven Frameworks for Advancing OER Electrocatalysts",
+      "year": 2026,
+      "publication": "https://doi.org/10.1002/adfm.77325",
+      "source": "https://openalex.org/W7197034126",
+      "countries": [
+        "CN"
+      ],
+      "targets": [
+        "W4385753749"
+      ]
+    },
+    {
+      "title": "Generative inverse estimation of 3D atomic coordination from near-edge spectra via equivariant diffusion models",
+      "year": 2026,
+      "publication": "https://doi.org/10.1038/s41524-026-02384-4",
+      "source": "https://openalex.org/W7130537381",
+      "countries": [
+        "JP"
+      ],
+      "targets": [
+        "W4385753749"
+      ]
+    },
+    {
+      "title": "Giant Non-Monotonic Temperature-Controlled Magnetic Anisotropy in FeGa-B/LiNbO 3 Magnetoelastic Heterostructures",
+      "year": 2026,
+      "publication": "https://doi.org/10.1021/acsaelm.6c00282",
+      "source": "https://openalex.org/W7163889828",
+      "countries": [
+        "IN",
+        "US"
+      ],
+      "targets": [
+        "W4412631094"
+      ]
+    },
+    {
+      "title": "Grain boundaries amplify local chemical ordering in complex concentrated alloys",
+      "year": 2026,
+      "publication": "https://doi.org/10.1016/j.actamat.2026.122017",
+      "source": "https://openalex.org/W7128706048",
+      "countries": [
+        "US"
+      ],
+      "targets": [
+        "W4308194811"
+      ]
+    },
+    {
+      "title": "Guided progressive reconstructive imaging: A new quantization-based framework for low-dose, high-throughput and real-time analytical ptychography",
+      "year": 2026,
+      "publication": "https://doi.org/10.1016/j.ultramic.2026.114411",
+      "source": "https://openalex.org/W7165637867",
+      "countries": [
+        "BE"
+      ],
+      "targets": [
+        "W4408932840"
+      ]
+    },
+    {
+      "title": "Hardening by annealing in the medium-entropy alloy CrCoNi after equal-channel angular pressing",
+      "year": 2026,
+      "publication": "https://doi.org/10.1016/j.mtcomm.2026.114751",
+      "source": "https://openalex.org/W7126073821",
+      "countries": [
+        "DE"
+      ],
+      "targets": [
+        "W4308194811"
+      ]
+    },
+    {
+      "title": "High-entropy alloy catalysts: from foundational thermodynamics to machine learning-enabled discovery and closed-loop optimization for electrocatalytic applications",
+      "year": 2026,
+      "publication": "https://doi.org/10.1016/j.ccr.2026.218431",
+      "source": "https://openalex.org/W7204566304",
+      "countries": [
+        "KR"
+      ],
+      "targets": [
+        "W4308194811"
+      ]
+    },
+    {
+      "title": "Hight Spatial Resolution Analysis of Delocalized Excitations with Polarization Selective Monochromated Electron Energy Loss Spectroscopy",
+      "year": 2026,
+      "publication": "https://doi.org/10.1093/mam/ozag053.912",
+      "source": "https://openalex.org/W7171398443",
+      "countries": [
+        "US"
+      ],
+      "targets": [
+        "W4396746858"
+      ]
+    },
+    {
+      "title": "In Situ Multiresolved Optical Imaging at Electrochemical Interfaces",
+      "year": 2026,
+      "publication": "https://doi.org/10.1002/cphc.70361",
+      "source": "https://openalex.org/W7154906008",
+      "countries": [
+        "CN",
+        "PK"
+      ],
+      "targets": [
+        "W4385753749"
+      ]
+    },
+    {
+      "title": "Integrated soft magnetic materials and applications: A review",
+      "year": 2026,
+      "publication": "https://doi.org/10.1016/j.jmmm.2026.174551",
+      "source": "https://openalex.org/W7212295453",
+      "countries": [
+        "US"
+      ],
+      "targets": [
+        "W4412631094"
+      ]
+    },
+    {
+      "title": "Intelligent identification of Raman-inactive molecules on a plasmonic ZIF-derived SERS platform",
+      "year": 2026,
+      "publication": "https://doi.org/10.1016/j.snb.2026.139591",
+      "source": "https://openalex.org/W7127052346",
+      "countries": [
+        "CN"
+      ],
+      "targets": [
+        "W4412461231"
+      ]
+    },
+    {
+      "title": "Magnetic imaging of macroscopic spin chirality flipping",
+      "year": 2026,
+      "publication": "https://doi.org/10.1103/qf51-yrqp",
+      "source": "https://openalex.org/W7138943971",
+      "countries": [
+        "DE",
+        "US"
+      ],
+      "targets": [
+        "W4416594254",
+        "W4403888133"
+      ]
+    },
+    {
+      "title": "Mapping metastable magnetic textures in (Fe 0.5 Co 0.5) 5 GeTe 2 with in situ Lorentz transmission electron microscopy",
+      "year": 2026,
+      "publication": "https://doi.org/10.1103/ml5v-s55s",
+      "source": "https://openalex.org/W7125943089",
+      "countries": [
+        "US"
+      ],
+      "targets": [
+        "W4414413756"
+      ]
+    },
+    {
+      "title": "Mapping Point Defect Landscapes in FCC Metals Using 4D-STEM Diffuse Scattering Signatures",
+      "year": 2026,
+      "publication": "https://doi.org/10.1093/mam/ozag053.605",
+      "source": "https://openalex.org/W7171412861",
+      "countries": [
+        "US"
+      ],
+      "targets": [
+        "W4385071777"
+      ]
+    },
+    {
+      "title": "Mechanoluminescent nanomaterials for biomedical applications",
+      "year": 2026,
+      "publication": "https://doi.org/10.1017/s297817012600004x",
+      "source": "https://openalex.org/W7225397134",
+      "countries": [
+        "CA"
+      ],
+      "targets": [
+        "W4412461231"
+      ]
+    },
+    {
+      "title": "Microstructural Characterization of ScAlN Thin Film by Cepstrum-Based Dictionary Matching of 4D-STEM Data",
+      "year": 2026,
+      "publication": "https://doi.org/10.1021/acs.nanolett.6c04133",
+      "source": "https://openalex.org/W7244822736",
+      "countries": [
+        "JP"
+      ],
+      "targets": [
+        "W4323980256"
+      ]
+    },
+    {
+      "title": "Minimizing barriers to efficient mechanoluminescence via polymer matrix integration",
+      "year": 2026,
+      "publication": "https://doi.org/10.1039/d5tc03797b",
+      "source": "https://openalex.org/W4416973174",
+      "countries": [
+        "IN",
+        "KR"
+      ],
+      "targets": [
+        "W4412461231"
+      ]
+    },
+    {
+      "title": "Modulation of interface magnetic anisotropy and Dzyaloshinskii-Moriya interaction by carbon doping in Co/Pt multilayers",
+      "year": 2026,
+      "publication": "https://doi.org/10.1103/hfv5-tr7y",
+      "source": "https://openalex.org/W7169815693",
+      "countries": [
+        "CN"
+      ],
+      "targets": [
+        "W4412631094"
+      ]
+    },
+    {
+      "title": "Multiferroic-like Quasiparticles in Ferroelectrics",
+      "year": 2026,
+      "publication": "https://doi.org/10.1103/gm7n-8ftp",
+      "source": "https://openalex.org/W7154377073",
+      "countries": [
+        "JP"
+      ],
+      "targets": [
+        "W4416594254"
+      ]
+    },
+    {
+      "title": "Multimodal Bioelectronics in Neuromodulation: Liquid Metals, Magnetoelectric, and High-Entropy Oxides",
+      "year": 2026,
+      "publication": "https://doi.org/10.1177/19373368261450074",
+      "source": "https://openalex.org/W7162323877",
+      "countries": [
+        "CN"
+      ],
+      "targets": [
+        "W4412461231"
+      ]
+    },
+    {
+      "title": "New Frontiers in Single-Atom Catalysis: Active-Site Dynamics and AI-Enabled Design",
+      "year": 2026,
+      "publication": "https://doi.org/10.1021/acs.chemrev.6c00200",
+      "source": "https://openalex.org/W7202358254",
+      "countries": [
+        "CN",
+        "SG"
+      ],
+      "targets": [
+        "W4385753749"
+      ]
+    },
+    {
+      "title": "Off-stoichiometry on chemical short-range ordering in VNbMoTaW refractory high entropy alloys",
+      "year": 2026,
+      "publication": "https://doi.org/10.1016/j.jallcom.2026.188328",
+      "source": "https://openalex.org/W7160026397",
+      "countries": [
+        "CN"
+      ],
+      "targets": [
+        "W4308194811"
+      ]
+    },
+    {
+      "title": "On the chemical potential difference-aided method for generating chemical short-range order structures",
+      "year": 2026,
+      "publication": "https://doi.org/10.1088/1361-651x/aec6bd",
+      "source": "https://openalex.org/W7239893800",
+      "countries": [
+        "US"
+      ],
+      "targets": [
+        "W4308194811"
+      ]
+    },
+    {
+      "title": "On the nature of chemical short-range order evolution",
+      "year": 2026,
+      "publication": "https://doi.org/10.1038/s41467-026-75622-4",
+      "source": "https://openalex.org/W7169826239",
+      "countries": [
+        "BR",
+        "CN",
+        "US"
+      ],
+      "targets": [
+        "W4308194811"
+      ]
+    },
+    {
+      "title": "Optical Phonon Hardening and Anisotropy at a Strained and Chemically Diffuse AlN/GaN Interface",
+      "year": 2026,
+      "publication": "https://doi.org/10.1021/acs.nanolett.6c02982",
+      "source": "https://openalex.org/W7211977153",
+      "countries": [
+        "CA",
+        "US"
+      ],
+      "targets": [
+        "W4396746858"
+      ]
+    },
+    {
+      "title": "Origin of High-Temperature Antiferromagnetic Order in a van der Waals Material",
+      "year": 2026,
+      "publication": "https://doi.org/10.48550/arxiv.2608.25209",
+      "source": "https://openalex.org/W7204454219",
+      "countries": [
+        "US"
+      ],
+      "targets": [
+        "W7117324798"
+      ]
+    },
+    {
+      "title": "Origin of multi- q charge-density-wave instabilities in quasi-one-dimensional NbTe 4",
+      "year": 2026,
+      "publication": "https://doi.org/10.1103/wjcd-swzp",
+      "source": "https://openalex.org/W7225124063",
+      "countries": [
+        "IN"
+      ],
+      "targets": [
+        "W4416594254"
+      ]
+    },
+    {
+      "title": "Origin of multiple skyrmion phases in EuAl4",
+      "year": 2026,
+      "publication": "https://doi.org/10.1038/s41467-026-71020-y",
+      "source": "https://openalex.org/W7154090292",
+      "countries": [
+        "JP"
+      ],
+      "targets": [
+        "W4416594254"
+      ]
+    },
+    {
+      "title": "pH-modulating binary hydrogen-bonded organic frameworks accelerate diabetic wound healing",
+      "year": 2026,
+      "publication": "https://doi.org/10.1186/s12951-026-04701-x",
+      "source": "https://openalex.org/W7165532914",
+      "countries": [
+        "CN",
+        "HK"
+      ],
+      "targets": [
+        "W4396746858"
+      ]
+    },
+    {
+      "title": "Phase transformation pathways in high-entropy alloys",
+      "year": 2026,
+      "publication": "https://doi.org/10.1016/b978-0-443-33542-6.00010-6",
+      "source": "https://openalex.org/W7160125777",
+      "countries": [
+        "US"
+      ],
+      "targets": [
+        "W4308194811"
+      ]
+    },
+    {
+      "title": "Phase-Resolved Electronic Structure of van der Waals ferromagnet Fe$_{5-x}$GeTe$_2$",
+      "year": 2026,
+      "publication": "https://doi.org/10.48550/arxiv.2612.13319",
+      "source": "https://openalex.org/W7249960347",
+      "countries": [
+        "AU",
+        "ES",
+        "SE"
+      ],
+      "targets": [
+        "W7117324798"
+      ]
+    },
+    {
+      "title": "Physics-guided machine learning and data fusion for analysing STEM data",
+      "year": 2026,
+      "publication": "https://doi.org/10.5075/epfl-thesis-12109",
+      "source": "https://openalex.org/W7223049658",
+      "countries": [
+        "CH"
+      ],
+      "targets": [
+        "W4385753749"
+      ]
+    },
+    {
+      "title": "Physics-informed unsupervised machine learning for 4D-STEM materials characterization",
+      "year": 2026,
+      "publication": "https://doi.org/10.21203/rs.3.rs-8846270/v1",
+      "source": "https://openalex.org/W7131356565",
+      "countries": [
+        "JP"
+      ],
+      "targets": [
+        "W4323980256"
+      ]
+    },
+    {
+      "title": "Predictive M‐Site Design of MAX‐Derived CoNi Composites: Dual‐Scale TaC + L1 2 Strengthening Enabled by Rare Metal Ta",
+      "year": 2026,
+      "publication": "https://doi.org/10.1002/rar2.70569",
+      "source": "https://openalex.org/W7204541910",
+      "countries": [
+        "CA",
+        "CN"
+      ],
+      "targets": [
+        "W4308194811"
+      ]
+    },
+    {
+      "title": "Probing the symmetries of nodal-line semimetal SrAl 4",
+      "year": 2026,
+      "publication": "https://doi.org/10.1103/78p9-rjxz",
+      "source": "https://openalex.org/W7202141382",
+      "countries": [
+        "CA",
+        "IL",
+        "US"
+      ],
+      "targets": [
+        "W4416594254"
+      ]
+    },
+    {
+      "title": "Processing, Microstructural Evolution and Engineering Performance of High-Entropy Alloys: A Review",
+      "year": 2026,
+      "publication": "https://doi.org/10.3390/ma19173807",
+      "source": "https://openalex.org/W7211886562",
+      "countries": [
+        "CN"
+      ],
+      "targets": [
+        "W4308194811"
+      ]
+    },
+    {
+      "title": "Pushing the limits of energy resolution by combining monochromated EELS with the CEOS energy-filtering and imaging device in the JEOL atomic-resolution multi-dimensional TEM",
+      "year": 2026,
+      "publication": "https://doi.org/10.1016/j.ultramic.2026.114449",
+      "source": "https://openalex.org/W7214578704",
+      "countries": [
+        "DE",
+        "JP"
+      ],
+      "targets": [
+        "W7171402033"
+      ]
+    },
+    {
+      "title": "PySlice: Routine Vibrational Electron Energy-Loss Spectroscopy Prediction with Universal Interatomic Potentials",
+      "year": 2026,
+      "publication": "https://doi.org/10.1038/s41524-026-02222-7",
+      "source": "https://openalex.org/W7168405238",
+      "countries": [
+        "SE",
+        "US"
+      ],
+      "targets": [
+        "W4396746858"
+      ]
+    },
+    {
+      "title": "Quantification of Magnetic Interactions in van der Waals Heterostructures Using Lorentz Transmission Electron Microscopy and Off‐Axis Electron Holography",
+      "year": 2026,
+      "publication": "https://doi.org/10.1002/adma.75479",
+      "source": "https://openalex.org/W7223467073",
+      "countries": [
+        "CZ",
+        "DE"
+      ],
+      "targets": [
+        "W7117324798"
+      ]
+    },
+    {
+      "title": "Quantification of the atomic-level structures and motifs of short-range order in Cr-Co-Ni alloys",
+      "year": 2026,
+      "publication": "https://doi.org/10.1016/j.actamat.2026.122878",
+      "source": "https://openalex.org/W7223396201",
+      "countries": [
+        "DE",
+        "JP",
+        "US"
+      ],
+      "targets": [
+        "W4308194811"
+      ]
+    },
+    {
+      "title": "Quantifying mode-resolved coherence in phonon transport in GaN/AlN superlattices",
+      "year": 2026,
+      "publication": "https://doi.org/10.1103/q6d9-mqs6",
+      "source": "https://openalex.org/W7129202032",
+      "countries": [
+        "CN"
+      ],
+      "targets": [
+        "W4396746858"
+      ]
+    },
+    {
+      "title": "Quantitative composition‑annealing temperature map of stacking‑fault energy in CoCrNi medium‑entropy alloys unveiled by first‑principles neural‑network potentials",
+      "year": 2026,
+      "publication": "https://doi.org/10.1016/j.scriptamat.2026.117222",
+      "source": "https://openalex.org/W7128924845",
+      "countries": [
+        "CN",
+        "JP"
+      ],
+      "targets": [
+        "W4308194811"
+      ]
+    },
+    {
+      "title": "Recent advances in AI-aided TEM image analysis: Emerging trends and applications",
+      "year": 2026,
+      "publication": "https://doi.org/10.1016/j.matdes.2026.115700",
+      "source": "https://openalex.org/W7130680039",
+      "countries": [
+        "KR"
+      ],
+      "targets": [
+        "W4393161921"
+      ]
+    },
+    {
+      "title": "Recent advances in mechanoluminescent nanophosphors: mechanisms, synthesis, applications and future directions",
+      "year": 2026,
+      "publication": "https://doi.org/10.1039/d6tc03150a",
+      "source": "https://openalex.org/W7225331027",
+      "countries": [
+        "CN"
+      ],
+      "targets": [
+        "W4412461231"
+      ]
+    },
+    {
+      "title": "Recent Advances in Sustainable Single‐Atom Catalysts from Biomass and Solid Waste: Design, Synthesis and Applications",
+      "year": 2026,
+      "publication": "https://doi.org/10.1002/advs.202524310",
+      "source": "https://openalex.org/W7135203638",
+      "countries": [
+        "AU",
+        "CN"
+      ],
+      "targets": [
+        "W4385753749"
+      ]
+    },
+    {
+      "title": "Reemergence of a Polar Instability at High Pressure in KNbO 3",
+      "year": 2026,
+      "publication": "https://doi.org/10.1103/vwp9-tr7b",
+      "source": "https://openalex.org/W4415195361",
+      "countries": [
+        "FR",
+        "LU"
+      ],
+      "targets": [
+        "W4416594254"
+      ]
+    },
+    {
+      "title": "Resolving phonons in superconductor Bi2Sr2CaCu2O8+δ at sub-unit-cell resolution",
+      "year": 2026,
+      "publication": "https://doi.org/10.1038/s41467-026-77617-7",
+      "source": "https://openalex.org/W4415311584",
+      "countries": [
+        "CN"
+      ],
+      "targets": [
+        "W4396746858"
+      ]
+    },
+    {
+      "title": "Revealing the elemental fluctuations and deformation mechanisms in VCoNi medium entropy alloy",
+      "year": 2026,
+      "publication": "https://doi.org/10.1016/j.jmrt.2026.07.169",
+      "source": "https://openalex.org/W7170072085",
+      "countries": [
+        "CN",
+        "HK"
+      ],
+      "targets": [
+        "W4308194811"
+      ]
+    },
+    {
+      "title": "Review of Graphene Liquid Cell (In Situ TEM) for Battery Materials",
+      "year": 2026,
+      "publication": "https://doi.org/10.1002/ece2.70130",
+      "source": "https://openalex.org/W7223113745",
+      "countries": [
+        "GB",
+        "KR",
+        "TZ"
+      ],
+      "targets": [
+        "W4393161921"
+      ]
+    },
+    {
+      "title": "Revisiting the role of chemical short-range and long-range order in the mechanical behavior of Ni–Cr binary solid solution alloy",
+      "year": 2026,
+      "publication": "https://doi.org/10.1016/j.actamat.2026.122877",
+      "source": "https://openalex.org/W7223291841",
+      "countries": [
+        "JP",
+        "US"
+      ],
+      "targets": [
+        "W4308194811"
+      ]
+    },
+    {
+      "title": "Short-range order in high entropy carbides",
+      "year": 2026,
+      "publication": "https://doi.org/10.1038/s41467-026-69095-8",
+      "source": "https://openalex.org/W7127617520",
+      "countries": [
+        "CN",
+        "US"
+      ],
+      "targets": [
+        "W4308194811"
+      ]
+    },
+    {
+      "title": "Short-range order in the CoCrFeMnNi high-entropy alloy from cluster expansion",
+      "year": 2026,
+      "publication": "https://doi.org/10.1557/s43579-026-00993-0",
+      "source": "https://openalex.org/W7163904524",
+      "countries": [
+        "BE",
+        "US"
+      ],
+      "targets": [
+        "W4308194811"
+      ]
+    },
+    {
+      "title": "Site-Specific Anchoring and Spectral Signatures of Single Atoms, Pairs and Chains for Cs supported on γ-Al2O3 from Atomic-Scale Imaging and 133Cs NMR",
+      "year": 2026,
+      "publication": "https://doi.org/10.26434/chemrxiv.15009512/v1",
+      "source": "https://openalex.org/W7214625149",
+      "countries": [
+        "CH"
+      ],
+      "targets": [
+        "W4385753749"
+      ]
+    },
+    {
+      "title": "Site‐Ordering/Disordering‐Induced Magnetic Textures in a vdW Ferromagnet via Engineered Inversion‐Symmetry Breaking",
+      "year": 2026,
+      "publication": "https://doi.org/10.1002/smll.76596",
+      "source": "https://openalex.org/W4394663075",
+      "countries": [
+        "CN"
+      ],
+      "targets": [
+        "W7117324798"
+      ]
+    },
+    {
+      "title": "Spontaneous spin-selective structural phase transition in chiral crystals",
+      "year": 2026,
+      "publication": "https://doi.org/10.1103/slkx-mc65",
+      "source": "https://openalex.org/W7115591093",
+      "countries": [],
+      "targets": [
+        "W4416594254"
+      ]
+    },
+    {
+      "title": "Statistical origin of CO tolerance during alkaline hydrogen oxidation on a PtRuNiCoFeMo high-entropy alloy",
+      "year": 2026,
+      "publication": "https://doi.org/10.1007/s11581-026-07511-1",
+      "source": "https://openalex.org/W7212191948",
+      "countries": [
+        "CN"
+      ],
+      "targets": [
+        "W4308194811"
+      ]
+    },
+    {
+      "title": "Strength–ductility enhancement in high‑entropy alloys: Dislocation mechanisms and hybrid pathways — a comprehensive review",
+      "year": 2026,
+      "publication": "https://doi.org/10.1016/j.jallcom.2026.186202",
+      "source": "https://openalex.org/W7123533752",
+      "countries": [
+        "NG",
+        "ZA"
+      ],
+      "targets": [
+        "W4308194811"
+      ]
+    },
+    {
+      "title": "Studying Energy and Quantum Materials using Liquid Helium Cooling S/TEM",
+      "year": 2026,
+      "publication": "https://doi.org/10.1093/mam/ozag053.878",
+      "source": "https://openalex.org/W7171465692",
+      "countries": [
+        "US"
+      ],
+      "targets": [
+        "W4403888133"
+      ]
+    },
+    {
+      "title": "Synthetic data in electron microscopy. AI co-expert-assisted review",
+      "year": 2026,
+      "publication": "https://doi.org/10.59761/rcr5240",
+      "source": "https://openalex.org/W7240090292",
+      "countries": [
+        "RU"
+      ],
+      "targets": [
+        "W4385753749"
+      ]
+    },
+    {
+      "title": "Temperature-Driven Evolution of Magnetization Dynamics in Cobalt-Doped Fe$_5$GeTe$_2$",
+      "year": 2026,
+      "publication": "https://doi.org/10.48550/arxiv.2611.10225",
+      "source": "https://openalex.org/W7225724172",
+      "countries": [
+        "DE",
+        "NL",
+        "SG",
+        "US"
+      ],
+      "targets": [
+        "W7117324798"
+      ]
+    },
+    {
+      "title": "Thermal Transport through Defects in Rutile with Atomic Resolution STEM-EELS",
+      "year": 2026,
+      "publication": "https://doi.org/10.1093/mam/ozag053.783",
+      "source": "https://openalex.org/W7171411694",
+      "countries": [
+        "GB",
+        "SE",
+        "US"
+      ],
+      "targets": [
+        "W4396746858"
+      ]
+    },
+    {
+      "title": "Thermally Programmable 90° Easy–Axis Rotation in Graded FeGa–B/LiNbO 3 Magnetoelastic Heterostructures With a Tunable Crossover",
+      "year": 2026,
+      "publication": "https://doi.org/10.1002/adfm.76683",
+      "source": "https://openalex.org/W7166079198",
+      "countries": [
+        "IN",
+        "US"
+      ],
+      "targets": [
+        "W4412631094"
+      ]
+    },
+    {
+      "title": "Two Distinct Phonon Wave Effects Control Thermal Transport across the Coherent–Incoherent Regime in Superlattices",
+      "year": 2026,
+      "publication": "https://doi.org/10.1002/advs.202517251",
+      "source": "https://openalex.org/W7127655460",
+      "countries": [
+        "CN",
+        "US"
+      ],
+      "targets": [
+        "W4396746858"
+      ]
+    },
+    {
+      "title": "Ultrafast switching of antiferromagnetic order by field-derivative torque",
+      "year": 2026,
+      "publication": "https://doi.org/10.1103/x9m5-yp3c",
+      "source": "https://openalex.org/W7125176476",
+      "countries": [
+        "IN"
+      ],
+      "targets": [
+        "W4412631094"
+      ]
+    },
+    {
+      "title": "Ultrasound-induced luminescence imaging for deep tissues",
+      "year": 2026,
+      "publication": "https://doi.org/10.7150/thno.133393",
+      "source": "https://openalex.org/W7214679825",
+      "countries": [
+        "CN",
+        "SG"
+      ],
+      "targets": [
+        "W4412461231"
+      ]
+    },
+    {
+      "title": "Understanding the Origins of Self-Recoverable Mechanoluminescence for Rational Materials Design",
+      "year": 2026,
+      "publication": "https://doi.org/10.1021/jacs.6c07144",
+      "source": "https://openalex.org/W7202195077",
+      "countries": [
+        "CN"
+      ],
+      "targets": [
+        "W4412461231"
+      ]
+    },
+    {
+      "title": "Universal electron diffuse scattering in FCC alloys: A kinematic thermal diffuse-scattering analysis",
+      "year": 2026,
+      "publication": "https://doi.org/10.1103/53wp-k3hy",
+      "source": "https://openalex.org/W7221664903",
+      "countries": [
+        "US"
+      ],
+      "targets": [
+        "W4308194811"
+      ]
+    },
+    {
+      "title": "Unsupervised Segmentation and Clustering Workflow for Efficient Processing of 4D-STEM and 5D-STEM Data",
+      "year": 2026,
+      "publication": "https://doi.org/10.1093/mam/ozag044",
+      "source": "https://openalex.org/W7163525181",
+      "countries": [
+        "US"
+      ],
+      "targets": [
+        "W4393161921"
+      ]
+    },
+    {
+      "title": "Unveiling High-Energy Ultrafast Responses Driven by Fermi-Level Gap Opening in Charge-Density Waves",
+      "year": 2026,
+      "publication": "https://doi.org/10.1103/vz71-r52l",
+      "source": "https://openalex.org/W7214611465",
+      "countries": [
+        "CN",
+        "DE"
+      ],
+      "targets": [
+        "W4403888133"
+      ]
+    },
+    {
+      "title": "Van Der Waals Spintronics Toward Neuromorphic Computing",
+      "year": 2026,
+      "publication": "https://doi.org/10.1002/adfm.78115",
+      "source": "https://openalex.org/W7204879797",
+      "countries": [
+        "US"
+      ],
+      "targets": [
+        "W4414413756"
+      ]
+    },
+    {
+      "title": "Visualizing Millisecond Atomic Dynamics of Nanocrystals in Liquid",
+      "year": 2026,
+      "publication": "https://doi.org/10.1021/jacs.6c08238",
+      "source": "https://openalex.org/W7165116582",
+      "countries": [
+        "KR",
+        "US"
+      ],
+      "targets": [
+        "W4393161921"
+      ]
+    },
+    {
+      "title": "Winding Charge Density Wave: Intertwining of Structural Chirality and Phase Topology of Electronic Order",
+      "year": 2026,
+      "publication": "https://doi.org/10.1103/1r92-yzsm",
+      "source": "https://openalex.org/W7167628133",
+      "countries": [
+        "JP"
+      ],
+      "targets": [
+        "W4416594254",
+        "W4403888133"
+      ]
+    },
+    {
+      "title": "WO₃ナノワイヤの電子線誘起還元機構と曲げひずみによる物性変化に関する研究",
+      "year": 2026,
+      "publication": "https://openalex.org/W7225533622",
+      "source": "https://openalex.org/W7225533622",
+      "countries": [
+        "JP"
+      ],
+      "targets": [
+        "W4414413756"
+      ]
+    },
+    {
+      "title": "A contrast-optimized hollow cone dark field imaging method for nanocrystalline in glass-ceramic materials",
+      "year": 2025,
+      "publication": "https://doi.org/10.1016/j.micron.2025.103983",
+      "source": "https://openalex.org/W7117722452",
+      "countries": [
+        "JP"
+      ],
+      "targets": [
+        "W4323980256"
+      ]
+    },
+    {
+      "title": "A magnon band analysis of GdRu2Si2 in the field-polarized state",
+      "year": 2025,
+      "publication": "https://doi.org/10.1038/s41535-025-00755-6",
+      "source": "https://openalex.org/W4409452092",
+      "countries": [
+        "AU",
+        "DE",
+        "GB",
+        "US"
+      ],
+      "targets": [
+        "W4403888133"
+      ]
+    },
+    {
+      "title": "Accelerating the discovery of low-energy structure configurations: A computational approach that integrates first-principles calculations, Monte Carlo sampling, and Machine Learning",
+      "year": 2025,
+      "publication": "https://doi.org/10.1016/j.scriptamat.2024.116535",
+      "source": "https://openalex.org/W4406740228",
+      "countries": [
+        "US"
+      ],
+      "targets": [
+        "W4308194811"
+      ]
+    },
+    {
+      "title": "Advances in Phonons: From Band Topology to Phonon Chirality",
+      "year": 2025,
+      "publication": "https://doi.org/10.48550/arxiv.2505.06179",
+      "source": "https://openalex.org/W4417024324",
+      "countries": [
+        "CN",
+        "JP",
+        "US"
+      ],
+      "targets": [
+        "W4416594254"
+      ]
+    },
+    {
+      "title": "Advances in Transmission Electron Microscopy to Image Nanocrystals",
+      "year": 2025,
+      "publication": "https://doi.org/10.1146/annurev-physchem-082624-082524",
+      "source": "https://openalex.org/W4417511053",
+      "countries": [
+        "KR",
+        "US"
+      ],
+      "targets": [
+        "W4393161921"
+      ]
+    },
+    {
+      "title": "Advancing Electrocatalyst Design Principles via Liquid-Phase Transmission Electron Microscopy",
+      "year": 2025,
+      "publication": "https://doi.org/10.1021/acscatal.5c06165",
+      "source": "https://openalex.org/W4416247220",
+      "countries": [
+        "US"
+      ],
+      "targets": [
+        "W4393161921"
+      ]
+    },
+    {
+      "title": "An AI‐Powered Methodology for Atomic‐Scale Analysis of Heterogenized Correlated Single‐Atom Catalysts",
+      "year": 2025,
+      "publication": "https://doi.org/10.1002/smtd.202402010",
+      "source": "https://openalex.org/W4410285796",
+      "countries": [
+        "ES"
+      ],
+      "targets": [
+        "W4385753749"
+      ]
+    },
+    {
+      "title": "Anisotropic lattice thermal conductivity in Sn 2 S 3: Role of rattling modes in phonon transport",
+      "year": 2025,
+      "publication": "https://doi.org/10.1103/j7pb-17wn",
+      "source": "https://openalex.org/W4413939366",
+      "countries": [
+        "CN"
+      ],
+      "targets": [
+        "W4396746858"
+      ]
+    },
+    {
+      "title": "Atom Identification in Bilayer Moiré Materials with Gomb-Net",
+      "year": 2025,
+      "publication": "https://doi.org/10.1021/acs.nanolett.5c01460",
+      "source": "https://openalex.org/W4410965812",
+      "countries": [
+        "TW",
+        "US"
+      ],
+      "targets": [
+        "W4385753749"
+      ]
+    },
+    {
+      "title": "Atomic Structure Determination of Amorphous Solids",
+      "year": 2025,
+      "publication": "https://doi.org/10.1093/mam/ozaf048.800",
+      "source": "https://openalex.org/W4412911418",
+      "countries": [
+        "US"
+      ],
+      "targets": [
+        "W4323980256",
+        "W4385072883"
+      ]
+    },
+    {
+      "title": "Atomic surface structure for unraveling the trade-off between the propane dehydrogenation activity and anti-deactivation of PtSn catalysts",
+      "year": 2025,
+      "publication": "https://doi.org/10.1039/d5sc01513h",
+      "source": "https://openalex.org/W4409126129",
+      "countries": [
+        "CN"
+      ],
+      "targets": [
+        "W4321375092"
+      ]
+    },
+    {
+      "title": "Atomic-scale mapping of interfacial phonon modes in epitaxial YB a 2 C u 3 O 7 − δ / (La, Sr) (Al, Ta) O 3 thin films: The role of surface phonons",
+      "year": 2025,
+      "publication": "https://doi.org/10.1103/lxqy-m2y9",
+      "source": "https://openalex.org/W4412087629",
+      "countries": [
+        "CA"
+      ],
+      "targets": [
+        "W4396746858"
+      ]
+    },
+    {
+      "title": "Auto-resolving the atomic structure at van der Waals interfaces using a generative model",
+      "year": 2025,
+      "publication": "https://doi.org/10.1038/s41467-025-58160-3",
+      "source": "https://openalex.org/W4408878556",
+      "countries": [
+        "CN"
+      ],
+      "targets": [
+        "W4385753749"
+      ]
+    },
+    {
+      "title": "Broken inversion symmetry in the charge density wave phase in EuAl 4",
+      "year": 2025,
+      "publication": "https://doi.org/10.1103/kl2z-brms",
+      "source": "https://openalex.org/W4413790135",
+      "countries": [
+        "DE",
+        "FR"
+      ],
+      "targets": [
+        "W4416594254",
+        "W4403888133"
+      ]
+    },
+    {
+      "title": "Decoupling of atomic interactions for accurate thermodynamic prediction in FCC alloys",
+      "year": 2025,
+      "publication": "https://doi.org/10.1039/d5mh00714c",
+      "source": "https://openalex.org/W4412728175",
+      "countries": [
+        "CN"
+      ],
+      "targets": [
+        "W4308194811"
+      ]
+    },
+    {
+      "title": "Deep learning-based workflow for atomic image denoising and chemical identification",
+      "year": 2025,
+      "publication": "https://doi.org/10.1016/j.cjsc.2025.100572",
+      "source": "https://openalex.org/W4408598234",
+      "countries": [
+        "CN"
+      ],
+      "targets": [
+        "W4385753749"
+      ]
+    },
+    {
+      "title": "Defect Localized Mechanoluminescence Model in Copper Doped Zinc Sulfide",
+      "year": 2025,
+      "publication": "https://doi.org/10.1021/acsnano.5c11956",
+      "source": "https://openalex.org/W4414556384",
+      "countries": [
+        "GB",
+        "KR"
+      ],
+      "targets": [
+        "W4412461231"
+      ]
+    },
+    {
+      "title": "Detecting Magnon-phonon coupling in yttrium iron garnet with variable temperature STEM-EELS",
+      "year": 2025,
+      "publication": "https://doi.org/10.1016/j.ultramic.2025.114265",
+      "source": "https://openalex.org/W4415559314",
+      "countries": [
+        "US"
+      ],
+      "targets": [
+        "W4396746858"
+      ]
+    },
+    {
+      "title": "Differentiating electron diffuse scattering via 4D-STEM spatial fluctuation and correlation analysis in complex FCC alloys",
+      "year": 2025,
+      "publication": "https://doi.org/10.1016/j.ultramic.2025.114228",
+      "source": "https://openalex.org/W4414042204",
+      "countries": [
+        "US"
+      ],
+      "targets": [
+        "W4308194811"
+      ]
+    },
+    {
+      "title": "Direct Visualization and Quantitative Insights into the Formation and Phase Evolution of Cu Nanoparticles via In Situ Liquid Phase 4D‐STEM",
+      "year": 2025,
+      "publication": "https://doi.org/10.1002/advs.202500706",
+      "source": "https://openalex.org/W4408824856",
+      "countries": [
+        "CN",
+        "DE",
+        "NL"
+      ],
+      "targets": [
+        "W4393161921"
+      ]
+    },
+    {
+      "title": "Dislocations in motion: engineering mechanoluminescence via pressure-driven phase transitions",
+      "year": 2025,
+      "publication": "https://doi.org/10.1007/s40843-025-3711-8",
+      "source": "https://openalex.org/W4417310227",
+      "countries": [
+        "CN",
+        "US"
+      ],
+      "targets": [
+        "W4412461231"
+      ]
+    },
+    {
+      "title": "Divergent evolution of slip banding in CrCoNi alloys",
+      "year": 2025,
+      "publication": "https://doi.org/10.1038/s41467-025-58480-4",
+      "source": "https://openalex.org/W4409488749",
+      "countries": [
+        "US"
+      ],
+      "targets": [
+        "W4308194811"
+      ]
+    },
+    {
+      "title": "Dual-phase strengthening and high-temperature performance of CoNiAlV medium-entropy alloy via in-situ VC formation from V2AlC",
+      "year": 2025,
+      "publication": "https://doi.org/10.1016/j.msea.2025.149166",
+      "source": "https://openalex.org/W4414440735",
+      "countries": [
+        "CN"
+      ],
+      "targets": [
+        "W4308194811"
+      ]
+    },
+    {
+      "title": "Effect of Sn on the perhydro-benzyltoluene dehydrogenation with the Sn-incorporated Pt/γ-Al2O3 catalyst",
+      "year": 2025,
+      "publication": "https://doi.org/10.1016/j.cjche.2025.11.018",
+      "source": "https://openalex.org/W7117754381",
+      "countries": [
+        "CN"
+      ],
+      "targets": [
+        "W4321375092"
+      ]
+    },
+    {
+      "title": "Effects of Adding Al/Fe Content on the Wear Properties in CoCrNi Medium-Entropy Alloy Coatings Deposited by Laser Cladding",
+      "year": 2025,
+      "publication": "https://doi.org/10.3390/coatings15030320",
+      "source": "https://openalex.org/W4408286833",
+      "countries": [
+        "CN",
+        "GB"
+      ],
+      "targets": [
+        "W4308194811"
+      ]
+    },
+    {
+      "title": "Elastic fields and dislocation pinning in random alloys with short-range order",
+      "year": 2025,
+      "publication": "https://doi.org/10.1088/1361-651x/adfe02",
+      "source": "https://openalex.org/W4413385396",
+      "countries": [
+        "FR",
+        "JP"
+      ],
+      "targets": [
+        "W4308194811"
+      ]
+    },
+    {
+      "title": "Electron Microscopy Approaches to Unraveling the Structure of Amorphous Materials",
+      "year": 2025,
+      "publication": "https://doi.org/10.1002/smtd.202501852",
+      "source": "https://openalex.org/W7117306128",
+      "countries": [
+        "US"
+      ],
+      "targets": [
+        "W4323980256"
+      ]
+    },
+    {
+      "title": "Electron-phonon coupling in EuAl 4 under hydrostatic pressure",
+      "year": 2025,
+      "publication": "https://doi.org/10.1103/physrevb.111.195150",
+      "source": "https://openalex.org/W4410590267",
+      "countries": [
+        "DE",
+        "ES",
+        "PL",
+        "RU",
+        "US"
+      ],
+      "targets": [
+        "W4403888133"
+      ]
+    },
+    {
+      "title": "Electron-transverse acoustic phonon couplings in three-dimensional pentatellurides",
+      "year": 2025,
+      "publication": "https://doi.org/10.1103/physrevb.111.165204",
+      "source": "https://openalex.org/W4409412530",
+      "countries": [
+        "CN"
+      ],
+      "targets": [
+        "W4416594254"
+      ]
+    },
+    {
+      "title": "Electroplating of Wear‐ and Corrosion‐Resistant CrCoNi Medium‐Entropy Alloys beyond Hard Chromium Coatings",
+      "year": 2025,
+      "publication": "https://doi.org/10.1002/adfm.202418621",
+      "source": "https://openalex.org/W4406593392",
+      "countries": [
+        "JP"
+      ],
+      "targets": [
+        "W4308194811"
+      ]
+    },
+    {
+      "title": "Empowering Generalist Material Intelligence with Large Language Models",
+      "year": 2025,
+      "publication": "https://doi.org/10.1002/adma.202502771",
+      "source": "https://openalex.org/W4410310579",
+      "countries": [
+        "US"
+      ],
+      "targets": [
+        "W4385753749"
+      ]
+    },
+    {
+      "title": "Engineering piezocatalytic nanomaterials for enhanced performance: reconciling specific surface area and piezoelectricity",
+      "year": 2025,
+      "publication": "https://doi.org/10.1080/30652669.2025.2544249",
+      "source": "https://openalex.org/W4413376414",
+      "countries": [
+        "US"
+      ],
+      "targets": [
+        "W4412461231"
+      ]
+    },
+    {
+      "title": "Evolution of ordering in TiV-M (M = Cr, Nb, Mo, Ta) medium entropy alloys: A combinational study of cluster expansion and Monte Carlo simulations",
+      "year": 2025,
+      "publication": "https://doi.org/10.1016/j.msea.2025.148483",
+      "source": "https://openalex.org/W4410278177",
+      "countries": [
+        "CN"
+      ],
+      "targets": [
+        "W4308194811"
+      ]
+    },
+    {
+      "title": "Exploring guest species in zeolites using transmission electron microscopy: a review and outlook",
+      "year": 2025,
+      "publication": "https://doi.org/10.1039/d5cs00159e",
+      "source": "https://openalex.org/W4409482802",
+      "countries": [
+        "CN"
+      ],
+      "targets": [
+        "W4403888133"
+      ]
+    },
+    {
+      "title": "Exploring Local Phonon Behavior on Oxide Nanoparticle Surfaces",
+      "year": 2025,
+      "publication": "https://doi.org/10.1093/mam/ozaf048.616",
+      "source": "https://openalex.org/W4412910712",
+      "countries": [
+        "US"
+      ],
+      "targets": [
+        "W4396746858"
+      ]
+    },
+    {
+      "title": "Film-based liquid cell TEM: Advances and applications in atomic-scale dynamics of metal nanocrystals",
+      "year": 2025,
+      "publication": "https://doi.org/10.26599/nr.2025.94908203",
+      "source": "https://openalex.org/W4415641979",
+      "countries": [],
+      "targets": [
+        "W4393161921"
+      ]
+    },
+    {
+      "title": "Generative learning of morphological and contrast heterogeneities for self-supervised electron micrograph segmentation",
+      "year": 2025,
+      "publication": "https://doi.org/10.1038/s41524-025-01800-5",
+      "source": "https://openalex.org/W4415660341",
+      "countries": [
+        "SG",
+        "US"
+      ],
+      "targets": [
+        "W4385753749"
+      ]
+    },
+    {
+      "title": "Grain Boundary Segregation Suppresses Local Short‐Range Ordering in Nanocrystalline High‐Entropy Alloys",
+      "year": 2025,
+      "publication": "https://doi.org/10.1002/advs.202515510",
+      "source": "https://openalex.org/W4416829647",
+      "countries": [
+        "CA",
+        "US"
+      ],
+      "targets": [
+        "W4308194811"
+      ]
+    },
+    {
+      "title": "Graphene Liquid Cells for In Situ Transmission Electron Microscopy: Unveiling Nanomaterial Growth and Etching",
+      "year": 2025,
+      "publication": "https://doi.org/10.1002/adma.202518883",
+      "source": "https://openalex.org/W4416594205",
+      "countries": [
+        "CN"
+      ],
+      "targets": [
+        "W4393161921"
+      ]
+    },
+    {
+      "title": "High-throughput explorations of mechanical and diffusion properties of CoNi-based alloys by using diffusion multiples",
+      "year": 2025,
+      "publication": "https://doi.org/10.1016/j.msea.2025.149370",
+      "source": "https://openalex.org/W4415687684",
+      "countries": [
+        "CN"
+      ],
+      "targets": [
+        "W4308194811"
+      ]
+    },
+    {
+      "title": "I -centered versus F -centered orthorhombic symmetry and negative thermal expansion of the charge density wave of EuAl 2 Ga 2",
+      "year": 2025,
+      "publication": "https://doi.org/10.1103/physrevb.111.155144",
+      "source": "https://openalex.org/W4409765258",
+      "countries": [
+        "DE",
+        "IN"
+      ],
+      "targets": [
+        "W4403888133"
+      ]
+    },
+    {
+      "title": "Imaging Degradation of III-V Quantum Dots Using Liquid-Phase TEM",
+      "year": 2025,
+      "publication": "https://doi.org/10.1093/mam/ozaf048.692",
+      "source": "https://openalex.org/W4412911569",
+      "countries": [
+        "US"
+      ],
+      "targets": [
+        "W4393161921"
+      ]
+    },
+    {
+      "title": "In situ and operando transmission electron microscopy for the synthesis, fundamental understanding and catalytic applications of nanoalloys",
+      "year": 2025,
+      "publication": "https://doi.org/10.1080/23746149.2025.2481277",
+      "source": "https://openalex.org/W4408787214",
+      "countries": [
+        "FR"
+      ],
+      "targets": [
+        "W4393161921"
+      ]
+    },
+    {
+      "title": "In Situ Gas-Phase 4D-STEM for Strain Mapping during Hydride Formation in Palladium Nanocubes",
+      "year": 2025,
+      "publication": "https://doi.org/10.1021/acs.nanolett.5c00702",
+      "source": "https://openalex.org/W4408809293",
+      "countries": [
+        "NL"
+      ],
+      "targets": [
+        "W4393161921"
+      ]
+    },
+    {
+      "title": "In-Situ 4D-STEM Mapping of Crystalline Orientation and 3D Topology of Gold Nanorods in Liquid Phase",
+      "year": 2025,
+      "publication": "https://doi.org/10.1093/mam/ozaf048.059",
+      "source": "https://openalex.org/W4412909466",
+      "countries": [
+        "DK",
+        "US"
+      ],
+      "targets": [
+        "W4393161921"
+      ]
+    },
+    {
+      "title": "Incommensurate Transverse Peierls Transition and Signature of Chiral Charge Density Wave in EuAl4",
+      "year": 2025,
+      "publication": "https://doi.org/10.1038/s41467-025-65374-y",
+      "source": "https://openalex.org/W4416594254",
+      "countries": [
+        "CN",
+        "HK",
+        "US"
+      ],
+      "targets": [
+        "W4403888133"
+      ]
+    },
+    {
+      "title": "Initial γ' phase formation mechanism in a GH4099 precipitation strengthened nickel-based superalloy",
+      "year": 2025,
+      "publication": "https://doi.org/10.1016/j.scriptamat.2025.116702",
+      "source": "https://openalex.org/W4409484595",
+      "countries": [
+        "CN"
+      ],
+      "targets": [
+        "W4308194811"
+      ]
+    },
+    {
+      "title": "Insights into strain delocalization and plasticity in pre-deformed metastable dual-phase medium-entropy alloys",
+      "year": 2025,
+      "publication": "https://doi.org/10.1016/j.msea.2025.148445",
+      "source": "https://openalex.org/W4410081026",
+      "countries": [
+        "JP",
+        "KR"
+      ],
+      "targets": [
+        "W4308194811"
+      ]
+    },
+    {
+      "title": "L12-type chemical short-range ordering in compositionally complex alloys",
+      "year": 2025,
+      "publication": "https://doi.org/10.1016/j.jmst.2025.06.024",
+      "source": "https://openalex.org/W4412864932",
+      "countries": [
+        "DE",
+        "GB"
+      ],
+      "targets": [
+        "W4308194811"
+      ]
+    },
+    {
+      "title": "Materials laboratories of the future for alloys, amorphous, and composite materials",
+      "year": 2025,
+      "publication": "https://doi.org/10.1557/s43577-024-00846-y",
+      "source": "https://openalex.org/W4406940305",
+      "countries": [
+        "US"
+      ],
+      "targets": [
+        "W4385753749"
+      ]
+    },
+    {
+      "title": "Measurement of phonon angular momentum",
+      "year": 2025,
+      "publication": "https://doi.org/10.1038/s41567-025-02952-3",
+      "source": "https://openalex.org/W4403758626",
+      "countries": [
+        "DE",
+        "US"
+      ],
+      "targets": [
+        "W4416594254"
+      ]
+    },
+    {
+      "title": "Mesoscale Magnetostructural Phase Separation in Fe‐deficient Fe 5 GeTe 2",
+      "year": 2025,
+      "publication": "https://doi.org/10.1002/adma.202515150",
+      "source": "https://openalex.org/W7117324798",
+      "countries": [
+        "AU",
+        "US"
+      ],
+      "targets": [
+        "W4414413756"
+      ]
+    },
+    {
+      "title": "Microstructure and wear performance of CoCrFeNi multi-principal element alloy coating deposited using laser cladding",
+      "year": 2025,
+      "publication": "https://doi.org/10.1016/j.intermet.2025.108829",
+      "source": "https://openalex.org/W4410841211",
+      "countries": [
+        "CN"
+      ],
+      "targets": [
+        "W4308194811"
+      ]
+    },
+    {
+      "title": "Microstructure of Silicon Anodes in Solid‐State Batteries ‐ From Crystalline to Amorphous",
+      "year": 2025,
+      "publication": "https://doi.org/10.1002/aenm.202504418",
+      "source": "https://openalex.org/W4415987064",
+      "countries": [
+        "CN",
+        "DE"
+      ],
+      "targets": [
+        "W4323980256"
+      ]
+    },
+    {
+      "title": "Nano‐Scale Phonon Dynamics in GaN: Fundamentals and Strategies for Thermal Transport Modulation",
+      "year": 2025,
+      "publication": "https://doi.org/10.1002/aelm.202500627",
+      "source": "https://openalex.org/W4416772482",
+      "countries": [
+        "CN"
+      ],
+      "targets": [
+        "W4396746858"
+      ]
+    },
+    {
+      "title": "Oxygen nanoclustering evades inverse Hall-Petch softening",
+      "year": 2025,
+      "publication": "https://doi.org/10.1038/s41467-025-66181-1",
+      "source": "https://openalex.org/W4416735639",
+      "countries": [
+        "AT",
+        "CN",
+        "HK"
+      ],
+      "targets": [
+        "W4308194811"
+      ]
+    },
+    {
+      "title": "pH-tuned reversible self-assembly of Janus particles for enhanced Raman imaging and sensing",
+      "year": 2025,
+      "publication": "https://doi.org/10.1007/s00216-025-05887-z",
+      "source": "https://openalex.org/W4410054675",
+      "countries": [
+        "US"
+      ],
+      "targets": [
+        "W4393161921"
+      ]
+    },
+    {
+      "title": "Precision nanoscience aided by multimodal observations",
+      "year": 2025,
+      "publication": "https://doi.org/10.1557/s43577-025-00958-z",
+      "source": "https://openalex.org/W4415477199",
+      "countries": [
+        "US"
+      ],
+      "targets": [
+        "W4393161921"
+      ]
+    },
+    {
+      "title": "Probing phonon transport dynamics across an interface by electron microscopy",
+      "year": 2025,
+      "publication": "https://doi.org/10.1038/s41586-025-09108-6",
+      "source": "https://openalex.org/W4411208643",
+      "countries": [
+        "CN"
+      ],
+      "targets": [
+        "W4396746858"
+      ]
+    },
+    {
+      "title": "Prospects of Nanoscience with Nanocrystals: 2025 Edition",
+      "year": 2025,
+      "publication": "https://doi.org/10.1021/acsnano.5c07838",
+      "source": "https://openalex.org/W4413965047",
+      "countries": [
+        "AT",
+        "BE",
+        "CH",
+        "CN",
+        "ES",
+        "FR",
+        "HK",
+        "KR",
+        "NL",
+        "SK",
+        "US"
+      ],
+      "targets": [
+        "W4321375092"
+      ]
+    },
+    {
+      "title": "Quantification of magnetization of nanostructures via three complementary methods",
+      "year": 2025,
+      "publication": "https://doi.org/10.1063/5.0266886",
+      "source": "https://openalex.org/W4411347633",
+      "countries": [
+        "CN",
+        "DE",
+        "IT"
+      ],
+      "targets": [
+        "W4408932840"
+      ]
+    },
+    {
+      "title": "Quantitative Imaging of Cobalt Phthalocyanine Distribution on Carbon Nanotubes: A Deep Learning Approach to Catalyst Characterization",
+      "year": 2025,
+      "publication": "https://doi.org/10.1021/acs.jpcc.5c04916",
+      "source": "https://openalex.org/W4416767577",
+      "countries": [
+        "US"
+      ],
+      "targets": [
+        "W4385753749"
+      ]
+    },
+    {
+      "title": "Recent progress in electron energy loss spectroscopy with concurrent spatial and momentum resolution",
+      "year": 2025,
+      "publication": "https://doi.org/10.1093/jmicro/dfaf035",
+      "source": "https://openalex.org/W4413817354",
+      "countries": [
+        "CN"
+      ],
+      "targets": [
+        "W4396746858"
+      ]
+    },
+    {
+      "title": "Redox‐Driven In Situ Formation of Bimetallic Catalysts via Sn 2+ /Sn 4+ Interconversion",
+      "year": 2025,
+      "publication": "https://doi.org/10.1002/anie.202502118",
+      "source": "https://openalex.org/W4411299865",
+      "countries": [
+        "CN"
+      ],
+      "targets": [
+        "W4321375092"
+      ]
+    },
+    {
+      "title": "Redox‐Driven In Situ Formation of Bimetallic Catalysts via Sn 2+ /Sn 4+ Interconversion",
+      "year": 2025,
+      "publication": "https://doi.org/10.1002/ange.202502118",
+      "source": "https://openalex.org/W4411312147",
+      "countries": [
+        "CN"
+      ],
+      "targets": [
+        "W4321375092"
+      ]
+    },
+    {
+      "title": "Selectively monitoring the operando temperature of active metal nanoparticles during catalytic reactions by X-ray absorption nanothermometry",
+      "year": 2025,
+      "publication": "https://doi.org/10.1038/s41929-025-01295-9",
+      "source": "https://openalex.org/W4407144662",
+      "countries": [
+        "BE",
+        "FR"
+      ],
+      "targets": [
+        "W4321375092"
+      ]
+    },
+    {
+      "title": "Short-range order in binary and multiple principal element alloys: A review",
+      "year": 2025,
+      "publication": "https://doi.org/10.1063/5.0275123",
+      "source": "https://openalex.org/W4411697686",
+      "countries": [
+        "CN"
+      ],
+      "targets": [
+        "W4308194811"
+      ]
+    },
+    {
+      "title": "Solid-solution like or nanoprecipitation like: the role of chemical short-range order in strengthening CoNiV",
+      "year": 2025,
+      "publication": "https://doi.org/10.1080/21663831.2025.2577755",
+      "source": "https://openalex.org/W4415672914",
+      "countries": [
+        "CN",
+        "DE"
+      ],
+      "targets": [
+        "W4308194811"
+      ]
+    },
+    {
+      "title": "Substitutional silicon content effect on the structural/mechanical modification of metastable triplex high entropy alloys",
+      "year": 2025,
+      "publication": "https://doi.org/10.1016/j.jmst.2025.01.029",
+      "source": "https://openalex.org/W4408149428",
+      "countries": [
+        "BR",
+        "JP",
+        "KR"
+      ],
+      "targets": [
+        "W4308194811"
+      ]
+    },
+    {
+      "title": "Synchronously improving strength and ductility in CoCrNi medium-entropy alloy by synergy of grain boundary engineering and short-range order tuning",
+      "year": 2025,
+      "publication": "https://doi.org/10.1016/j.msea.2025.149668",
+      "source": "https://openalex.org/W7116952630",
+      "countries": [
+        "CN"
+      ],
+      "targets": [
+        "W4308194811"
+      ]
+    },
+    {
+      "title": "The Next Generation of Analytical and Experimental Approaches for Collective Excitations with Monochromated Electron Energy-Loss Spectroscopy",
+      "year": 2025,
+      "publication": "https://doi.org/10.1093/mam/ozaf048.590",
+      "source": "https://openalex.org/W4412909906",
+      "countries": [
+        "US"
+      ],
+      "targets": [
+        "W4396746858"
+      ]
+    },
+    {
+      "title": "Time-resolved Brownian tomography of single nanocrystals in liquid during oxidative etching",
+      "year": 2025,
+      "publication": "https://doi.org/10.1038/s41467-025-56476-8",
+      "source": "https://openalex.org/W4406923420",
+      "countries": [
+        "KR",
+        "US"
+      ],
+      "targets": [
+        "W4393161921"
+      ]
+    },
+    {
+      "title": "Topology-Driven Vibrations in a Chiral Polar Vortex Lattice",
+      "year": 2025,
+      "publication": "https://doi.org/10.48550/arxiv.2509.10783",
+      "source": "https://openalex.org/W4416258773",
+      "countries": [
+        "US"
+      ],
+      "targets": [
+        "W4396746858"
+      ]
+    },
+    {
+      "title": "Ultralow-temperature cryogenic transmission electron microscopy using a new helium flow cryostat stage",
+      "year": 2025,
+      "publication": "https://doi.org/10.1016/j.ultramic.2025.114263",
+      "source": "https://openalex.org/W4415592003",
+      "countries": [
+        "JP",
+        "US"
+      ],
+      "targets": [
+        "W4403888133"
+      ]
+    },
+    {
+      "title": "Understanding Electrochemical Degradation via Liquid Phase Transmission Electron Microscopy",
+      "year": 2025,
+      "publication": "https://doi.org/10.1021/acs.jpcc.5c01320",
+      "source": "https://openalex.org/W4409446920",
+      "countries": [
+        "US"
+      ],
+      "targets": [
+        "W4393161921"
+      ]
+    },
+    {
+      "title": "Unraveling Materials Synthesis Mechanisms Using In Situ Transmission Electron Microscopy and Neutron Scattering",
+      "year": 2025,
+      "publication": "https://doi.org/10.1021/acs.chemrev.5c00063",
+      "source": "https://openalex.org/W4414038248",
+      "countries": [
+        "US"
+      ],
+      "targets": [
+        "W4385753749"
+      ]
+    },
+    {
+      "title": "Utilizing Tunable Spatial-Momentum Resolution to Understand Collective Excitations in Solids",
+      "year": 2025,
+      "publication": "https://doi.org/10.1093/mam/ozaf048.597",
+      "source": "https://openalex.org/W4412909253",
+      "countries": [
+        "US"
+      ],
+      "targets": [
+        "W4396746858"
+      ]
+    },
+    {
+      "title": "Wear behavior of CoCrNi medium entropy alloy: A comparison between casting and laser powder bed fusion fabrication",
+      "year": 2025,
+      "publication": "https://doi.org/10.1016/j.jallcom.2025.185307",
+      "source": "https://openalex.org/W4416757691",
+      "countries": [
+        "CN"
+      ],
+      "targets": [
+        "W4308194811"
+      ]
+    },
+    {
+      "title": "(Ultra)wide bandgap semiconductor heterostructures for electronics cooling",
+      "year": 2024,
+      "publication": "https://doi.org/10.1063/5.0185305",
+      "source": "https://openalex.org/W4404698529",
+      "countries": [
+        "CN",
+        "JP",
+        "US"
+      ],
+      "targets": [
+        "W4396746858"
+      ]
+    },
+    {
+      "title": "4D-STEM analysis of materials: Progress and Future",
+      "year": 2024,
+      "publication": "https://doi.org/10.31613/ceramist.2024.27.2.01",
+      "source": "https://openalex.org/W4401378786",
+      "countries": [
+        "KR"
+      ],
+      "targets": [
+        "W4393161921"
+      ]
+    },
+    {
+      "title": "Advanced Compressive Sensing and Dynamic Sampling for 4D‐STEM Imaging of Interfaces",
+      "year": 2024,
+      "publication": "https://doi.org/10.1002/smtd.202400742",
+      "source": "https://openalex.org/W4402900320",
+      "countries": [
+        "US"
+      ],
+      "targets": [
+        "W4385753749"
+      ]
+    },
+    {
+      "title": "Advanced high-entropy alloys breaking the property limits of current materials",
+      "year": 2024,
+      "publication": "https://doi.org/10.1016/j.jmst.2023.12.006",
+      "source": "https://openalex.org/W4390630293",
+      "countries": [
+        "CN",
+        "US"
+      ],
+      "targets": [
+        "W4308194811"
+      ]
+    },
+    {
+      "title": "Advancing Nanobeam Four-Dimensional Scanning Transmission Electron Microscopy (4D-STEM) for Strain Analysis",
+      "year": 2024,
+      "publication": "https://openalex.org/W7203504303",
+      "source": "https://openalex.org/W7203504303",
+      "countries": [
+        "US"
+      ],
+      "targets": [
+        "W4308194811"
+      ]
+    },
+    {
+      "title": "Chemical ordering and magnetism in face-centered cubic CrCoNi alloy",
+      "year": 2024,
+      "publication": "https://doi.org/10.1038/s41524-024-01439-8",
+      "source": "https://openalex.org/W4405530412",
+      "countries": [
+        "DE"
+      ],
+      "targets": [
+        "W4308194811"
+      ]
+    },
+    {
+      "title": "Chemical-motif characterization of short-range order with E(3)-equivariant graph neural networks",
+      "year": 2024,
+      "publication": "https://doi.org/10.1038/s41524-024-01393-5",
+      "source": "https://openalex.org/W4402525032",
+      "countries": [
+        "US"
+      ],
+      "targets": [
+        "W4308194811"
+      ]
+    },
+    {
+      "title": "Combining electron microscopy with atomic-scale calculations—A personal perspective",
+      "year": 2024,
+      "publication": "https://doi.org/10.1088/1674-1056/ad8ece",
+      "source": "https://openalex.org/W4404081178",
+      "countries": [
+        "US"
+      ],
+      "targets": [
+        "W4401006734",
+        "W4396746858"
+      ]
+    },
+    {
+      "title": "Compositional effect on pressure-induced polymorphism in high-entropy alloys",
+      "year": 2024,
+      "publication": "https://doi.org/10.1016/j.mtchem.2024.102435",
+      "source": "https://openalex.org/W4404990425",
+      "countries": [
+        "CN",
+        "JP",
+        "US"
+      ],
+      "targets": [
+        "W4308194811"
+      ]
+    },
+    {
+      "title": "Compositional fluctuation and local chemical ordering in multi-principal element alloys",
+      "year": 2024,
+      "publication": "https://doi.org/10.1016/j.jmst.2024.09.008",
+      "source": "https://openalex.org/W4402838524",
+      "countries": [
+        "CN"
+      ],
+      "targets": [
+        "W4308194811"
+      ]
+    },
+    {
+      "title": "Comprehensive analysis of ordering in CoCrNi and CrNi2 alloys",
+      "year": 2024,
+      "publication": "https://doi.org/10.1038/s41467-024-52018-w",
+      "source": "https://openalex.org/W4402298935",
+      "countries": [
+        "BR",
+        "DE",
+        "US"
+      ],
+      "targets": [
+        "W4308194811"
+      ]
+    },
+    {
+      "title": "Critical impacts of thermodynamic instability and short-range order on deformation mechanisms of VCoNi medium-entropy alloy",
+      "year": 2024,
+      "publication": "https://doi.org/10.1016/j.actamat.2024.120190",
+      "source": "https://openalex.org/W4400742803",
+      "countries": [
+        "CN",
+        "HK",
+        "US"
+      ],
+      "targets": [
+        "W4308194811"
+      ]
+    },
+    {
+      "title": "Deep Generative Models-Assisted Automated Labeling for Electron Microscopy Images Segmentation",
+      "year": 2024,
+      "publication": "https://doi.org/10.48550/arxiv.2407.19544",
+      "source": "https://openalex.org/W4401201772",
+      "countries": [
+        "SG",
+        "US"
+      ],
+      "targets": [
+        "W4385753749"
+      ]
+    },
+    {
+      "title": "Deformation-induced multi-step TRIP/TWIP(fcc, hcp) behaviors in metastable Fe55Mn25Co10Cr10 high-entropy alloy at ambient and cryogenic temperatures",
+      "year": 2024,
+      "publication": "https://doi.org/10.1016/j.msea.2024.147030",
+      "source": "https://openalex.org/W4401198938",
+      "countries": [
+        "KR"
+      ],
+      "targets": [
+        "W4308194811"
+      ]
+    },
+    {
+      "title": "Diffuse electron scattering reveals kinetic frustration as origin of order in CoCrNi medium entropy alloy",
+      "year": 2024,
+      "publication": "https://doi.org/10.1016/j.actamat.2024.119753",
+      "source": "https://openalex.org/W4391734555",
+      "countries": [
+        "BE",
+        "US"
+      ],
+      "targets": [
+        "W4308194811"
+      ]
+    },
+    {
+      "title": "Direct observation of structural disorder effects on iridium dioxide nanocrystal dissolution",
+      "year": 2024,
+      "publication": "https://doi.org/10.1016/j.matt.2024.11.003",
+      "source": "https://openalex.org/W4404747367",
+      "countries": [
+        "US"
+      ],
+      "targets": [
+        "W4393161921"
+      ]
+    },
+    {
+      "title": "Direct quantitative assessment of single-atom metal sites supported on powder catalysts",
+      "year": 2024,
+      "publication": "https://doi.org/10.1038/s43246-024-00652-8",
+      "source": "https://openalex.org/W4402991958",
+      "countries": [
+        "ES"
+      ],
+      "targets": [
+        "W4385753749"
+      ]
+    },
+    {
+      "title": "Dynamic Behavior of Pt Multimetallic Alloys for Active and Stable Propane Dehydrogenation Catalysts",
+      "year": 2024,
+      "publication": "https://doi.org/10.1021/jacs.4c09424",
+      "source": "https://openalex.org/W4403922156",
+      "countries": [
+        "US"
+      ],
+      "targets": [
+        "W4321375092"
+      ]
+    },
+    {
+      "title": "Dynamic Local Order and Ultralow Thermal Conductivity of Cs 2 AgBiBr 6",
+      "year": 2024,
+      "publication": "https://doi.org/10.1021/acs.nanolett.4c05171",
+      "source": "https://openalex.org/W4405431353",
+      "countries": [
+        "CN",
+        "JP"
+      ],
+      "targets": [
+        "W4308194811"
+      ]
+    },
+    {
+      "title": "Efficient Dehydrogenation of Propane to Propene over PtIn Nanoclusters Encapsulated in Hollow-Structured Silicalite-1",
+      "year": 2024,
+      "publication": "https://doi.org/10.1021/acscatal.4c05135",
+      "source": "https://openalex.org/W4404483179",
+      "countries": [
+        "CN"
+      ],
+      "targets": [
+        "W4321375092"
+      ]
+    },
+    {
+      "title": "Electron Microscopy of Transformation Induces Lattice Distortions in TiHfZrNb0.3 Refractory High Entropy Alloys",
+      "year": 2024,
+      "publication": "https://doi.org/10.1093/mam/ozae044.654",
+      "source": "https://openalex.org/W4401006315",
+      "countries": [
+        "US"
+      ],
+      "targets": [
+        "W4308194811"
+      ]
+    },
+    {
+      "title": "Evaluation of the effect of atomic ordering on the properties of the Cr33Co33Ni33 multiprincipal element alloy",
+      "year": 2024,
+      "publication": "https://openalex.org/W7120754899",
+      "source": "https://openalex.org/W7120754899",
+      "countries": [
+        "BR"
+      ],
+      "targets": [
+        "W4308194811"
+      ]
+    },
+    {
+      "title": "Evolution of the Active Phase of Pt/Sn–Al 2 O 3 Catalysts During Acidic Impregnation and Their Use in Propane Dehydrogenation",
+      "year": 2024,
+      "publication": "https://doi.org/10.1021/acsami.4c11358",
+      "source": "https://openalex.org/W4401947900",
+      "countries": [
+        "CN"
+      ],
+      "targets": [
+        "W4321375092"
+      ]
+    },
+    {
+      "title": "Interplay between Thermal Vacancy and Short-Range Order in Complex Concentrated Alloys",
+      "year": 2024,
+      "publication": "https://doi.org/10.1016/j.jallcom.2024.173788",
+      "source": "https://openalex.org/W4391569017",
+      "countries": [
+        "US"
+      ],
+      "targets": [
+        "W4308194811"
+      ]
+    },
+    {
+      "title": "Machine learning-guided design, synthesis, and characterization of atomically dispersed electrocatalysts",
+      "year": 2024,
+      "publication": "https://doi.org/10.1016/j.coelec.2024.101578",
+      "source": "https://openalex.org/W4401822663",
+      "countries": [
+        "US"
+      ],
+      "targets": [
+        "W4385753749"
+      ]
+    },
+    {
+      "title": "Machine Learning‐Enabled Tomographic Imaging of Chemical Short‐Range Atomic Ordering",
+      "year": 2024,
+      "publication": "https://doi.org/10.1002/adma.202407564",
+      "source": "https://openalex.org/W4401550998",
+      "countries": [
+        "CH",
+        "CN",
+        "DE",
+        "GB",
+        "US"
+      ],
+      "targets": [
+        "W4308194811"
+      ]
+    },
+    {
+      "title": "Morphogenesis–morphology–function relationships of irregular nanomaterials using advanced electron microscopy and graph theory",
+      "year": 2024,
+      "publication": "https://openalex.org/W7220793993",
+      "source": "https://openalex.org/W7220793993",
+      "countries": [],
+      "targets": [
+        "W4393161921"
+      ]
+    },
+    {
+      "title": "Multiple potential phase-separation paths in multi-principal element alloys",
+      "year": 2024,
+      "publication": "https://doi.org/10.1016/j.mtnano.2024.100511",
+      "source": "https://openalex.org/W4401852219",
+      "countries": [
+        "CN"
+      ],
+      "targets": [
+        "W4308194811"
+      ]
+    },
+    {
+      "title": "Negative enthalpy alloys and local chemical ordering: a concept and route leading to synergy of strength and ductility",
+      "year": 2024,
+      "publication": "https://doi.org/10.1093/nsr/nwae026",
+      "source": "https://openalex.org/W4391041953",
+      "countries": [
+        "CN",
+        "HK"
+      ],
+      "targets": [
+        "W4308194811"
+      ]
+    },
+    {
+      "title": "Observing the evolution of 1D nanostructures in liquids: Advances and application",
+      "year": 2024,
+      "publication": "https://doi.org/10.1016/j.cej.2024.158743",
+      "source": "https://openalex.org/W4405624524",
+      "countries": [
+        "CN"
+      ],
+      "targets": [
+        "W4393161921"
+      ]
+    },
+    {
+      "title": "Platinum–Tin Surface Alloys Studied during O 2 Exposure and CO Oxidation Using Grazing Incidence XANES",
+      "year": 2024,
+      "publication": "https://doi.org/10.1021/acs.jpcc.4c05582",
+      "source": "https://openalex.org/W4405175817",
+      "countries": [
+        "SE",
+        "US"
+      ],
+      "targets": [
+        "W4321375092"
+      ]
+    },
+    {
+      "title": "Precise positional alignment of atom-resolved HAADF images of heteroepitaxial interface with low signal-to-noise ratio",
+      "year": 2024,
+      "publication": "https://doi.org/10.1093/jmicro/dfae038",
+      "source": "https://openalex.org/W4402278687",
+      "countries": [
+        "JP"
+      ],
+      "targets": [
+        "W4323980256"
+      ]
+    },
+    {
+      "title": "Quantifying chemical short-range order in metallic alloys",
+      "year": 2024,
+      "publication": "https://doi.org/10.1073/pnas.2322962121",
+      "source": "https://openalex.org/W4399622228",
+      "countries": [
+        "US"
+      ],
+      "targets": [
+        "W4308194811"
+      ]
+    },
+    {
+      "title": "Quantifying the Site Heterogeneities of Non‐Uniform Catalysts Using QuantEXAFS",
+      "year": 2024,
+      "publication": "https://doi.org/10.1002/cmtd.202400020",
+      "source": "https://openalex.org/W4404591544",
+      "countries": [
+        "US"
+      ],
+      "targets": [
+        "W4321375092"
+      ]
+    },
+    {
+      "title": "Quantifying the thickness of WTe2 using atomic-resolution STEM simulations and supervised machine learning",
+      "year": 2024,
+      "publication": "https://doi.org/10.1063/5.0188928",
+      "source": "https://openalex.org/W4392375440",
+      "countries": [
+        "US"
+      ],
+      "targets": [
+        "W4385753749"
+      ]
+    },
+    {
+      "title": "Quantitative Description of Metal Center Organization and Interactions in Single‐Atom Catalysts (Adv. Mater. 5/2024)",
+      "year": 2024,
+      "publication": "https://doi.org/10.1002/adma.202470038",
+      "source": "https://openalex.org/W4391439528",
+      "countries": [
+        "CH",
+        "ES",
+        "SG"
+      ],
+      "targets": [
+        "W4385753749"
+      ]
+    },
+    {
+      "title": "Rejuvenation as the origin of planar defects in the CrCoNi medium entropy alloy",
+      "year": 2024,
+      "publication": "https://doi.org/10.1038/s41467-024-45696-z",
+      "source": "https://openalex.org/W4391883310",
+      "countries": [
+        "CN",
+        "US"
+      ],
+      "targets": [
+        "W4308194811"
+      ]
+    },
+    {
+      "title": "Short-range-order degree dominated physical and mechanical properties of refractory multi-principal element alloys: a first-principles study",
+      "year": 2024,
+      "publication": "https://doi.org/10.1088/1402-4896/ad3a49",
+      "source": "https://openalex.org/W4393851876",
+      "countries": [
+        "CN",
+        "US"
+      ],
+      "targets": [
+        "W4308194811"
+      ]
+    },
+    {
+      "title": "Space group prediction of complex alloy systems by product-based neural networks",
+      "year": 2024,
+      "publication": "https://doi.org/10.1016/j.intermet.2024.108489",
+      "source": "https://openalex.org/W4402494054",
+      "countries": [
+        "CN"
+      ],
+      "targets": [
+        "W4308194811"
+      ]
+    },
+    {
+      "title": "Statistical analysis of HAADF-STEM images to determine the surface coverage and distribution of immobilized molecular complexes",
+      "year": 2024,
+      "publication": "https://doi.org/10.1016/j.matt.2024.11.013",
+      "source": "https://openalex.org/W4405185976",
+      "countries": [
+        "US"
+      ],
+      "targets": [
+        "W4385753749"
+      ]
+    },
+    {
+      "title": "Structural degeneracy and formation of crystallographic domains in epitaxial LaFeO3 films revealed by machine-learning assisted 4D-STEM",
+      "year": 2024,
+      "publication": "https://doi.org/10.1038/s41598-024-54661-1",
+      "source": "https://openalex.org/W4391966042",
+      "countries": [
+        "US"
+      ],
+      "targets": [
+        "W4308194811"
+      ]
+    },
+    {
+      "title": "Structural evolution of short-range order in CrCoNi and MnCoNi medium-entropy alloys",
+      "year": 2024,
+      "publication": "https://doi.org/10.1103/physrevmaterials.8.013601",
+      "source": "https://openalex.org/W4390662226",
+      "countries": [
+        "JP"
+      ],
+      "targets": [
+        "W4308194811"
+      ]
+    },
+    {
+      "title": "Systematic Exploration of a Multi-Promoter Catalyst Composition Space with Limited Experiments: Non-Oxidative Propane Dehydrogenation to Propylene",
+      "year": 2024,
+      "publication": "https://doi.org/10.1021/acscatal.4c01740",
+      "source": "https://openalex.org/W4399126277",
+      "countries": [
+        "DE"
+      ],
+      "targets": [
+        "W4321375092"
+      ]
+    },
+    {
+      "title": "Tailoring short-range order and dislocation evolution in Cr–Co–Ni medium-entropy alloys: A molecular dynamics study",
+      "year": 2024,
+      "publication": "https://doi.org/10.1016/j.matdes.2024.112840",
+      "source": "https://openalex.org/W4392659547",
+      "countries": [
+        "CN",
+        "SG"
+      ],
+      "targets": [
+        "W4308194811"
+      ]
+    },
+    {
+      "title": "Tailoring the aluminum nanocrystal surface oxide for all-aluminum-based antenna-reactor plasmonic photocatalysts",
+      "year": 2024,
+      "publication": "https://doi.org/10.1073/pnas.2321852121",
+      "source": "https://openalex.org/W4392451418",
+      "countries": [
+        "US"
+      ],
+      "targets": [
+        "W4323980256"
+      ]
+    },
+    {
+      "title": "Tandem Upgrading of Bio‐Furans to Benzene, Toluene, and p‐xylene by Pt1Sn1 Intermetallic Coupling Ordered Mesoporous SnO2 Catalyst",
+      "year": 2024,
+      "publication": "https://doi.org/10.1002/adma.202415295",
+      "source": "https://openalex.org/W4404544685",
+      "countries": [
+        "CN"
+      ],
+      "targets": [
+        "W4321375092"
+      ]
+    },
+    {
+      "title": "Temperature‐dependent heat transfer deterioration in ordered graphene/ceramic composites",
+      "year": 2024,
+      "publication": "https://doi.org/10.1111/jace.20253",
+      "source": "https://openalex.org/W4404331059",
+      "countries": [
+        "CN"
+      ],
+      "targets": [
+        "W4396746858"
+      ]
+    },
+    {
+      "title": "The effect of chemical short-range order on incipient plastic behavior in FCC structured high entropy alloys",
+      "year": 2024,
+      "publication": "https://doi.org/10.1016/j.matchar.2024.114357",
+      "source": "https://openalex.org/W4402423964",
+      "countries": [
+        "CN",
+        "HK"
+      ],
+      "targets": [
+        "W4308194811"
+      ]
+    },
+    {
+      "title": "The lattice friction stress driven temperature-dependent tensile deformation behaviors of CoNiCr2 eutectic medium-entropy alloy",
+      "year": 2024,
+      "publication": "https://doi.org/10.1016/j.jmst.2024.09.006",
+      "source": "https://openalex.org/W4402667345",
+      "countries": [
+        "CN"
+      ],
+      "targets": [
+        "W4308194811"
+      ]
+    },
+    {
+      "title": "Toward Quantitative Electrodeposition via In Situ Liquid Phase Transmission Electron Microscopy: Studying Electroplated Zinc Using Basic Image Processing and 4D STEM",
+      "year": 2024,
+      "publication": "https://doi.org/10.1002/smtd.202400081",
+      "source": "https://openalex.org/W4396519529",
+      "countries": [
+        "DE",
+        "GB",
+        "NL"
+      ],
+      "targets": [
+        "W4393161921"
+      ]
+    },
+    {
+      "title": "Ubiquitous short-range order in multi-principal element alloys",
+      "year": 2024,
+      "publication": "https://doi.org/10.1038/s41467-024-49606-1",
+      "source": "https://openalex.org/W4401220548",
+      "countries": [
+        "DE",
+        "US"
+      ],
+      "targets": [
+        "W4308194811"
+      ]
+    },
+    {
+      "title": "Understanding chiral charge-density wave by frozen chiral phonon",
+      "year": 2024,
+      "publication": "https://doi.org/10.1038/s41524-024-01440-1",
+      "source": "https://openalex.org/W4404517100",
+      "countries": [
+        "CN",
+        "US"
+      ],
+      "targets": [
+        "W4416594254"
+      ]
+    },
+    {
+      "title": "Unsupervised machine learning and cepstral analysis with 4D-STEM for characterizing complex microstructures of metallic alloys",
+      "year": 2024,
+      "publication": "https://doi.org/10.1038/s41524-024-01414-3",
+      "source": "https://openalex.org/W4402632987",
+      "countries": [
+        "US"
+      ],
+      "targets": [
+        "W4385073245",
+        "W4323980256",
+        "W4385072883",
+        "W4308194811"
+      ]
+    },
+    {
+      "title": "Unveiling and mapping polymorphs in fluorite Y 2 TiO 5 using 4D‐STEM and unsupervised machine learning",
+      "year": 2024,
+      "publication": "https://doi.org/10.1111/jace.20309",
+      "source": "https://openalex.org/W4405560554",
+      "countries": [
+        "JP",
+        "US"
+      ],
+      "targets": [
+        "W4308194811"
+      ]
+    },
+    {
+      "title": "Unveiling Nanoscale Ordering in Amorphous Semiconducting Polymers Using Four-Dimensional Scanning Transmission Electron Microscopy",
+      "year": 2024,
+      "publication": "https://doi.org/10.1021/acsami.4c11198",
+      "source": "https://openalex.org/W4403120416",
+      "countries": [
+        "GB",
+        "US"
+      ],
+      "targets": [
+        "W4323980256"
+      ]
+    },
+    {
+      "title": "Unveiling the mechanism of tuning elemental distribution in high entropy alloys and its effect on thermal stability",
+      "year": 2024,
+      "publication": "https://doi.org/10.1039/d4na00202d",
+      "source": "https://openalex.org/W4399543767",
+      "countries": [
+        "CN"
+      ],
+      "targets": [
+        "W4308194811"
+      ]
+    },
+    {
+      "title": "4D-STEM Diffuse Scattering Characterization for Detection of Short-range Ordering – A New Procedure for Pattern and Spatial Distribution Visualization",
+      "year": 2023,
+      "publication": "https://doi.org/10.1093/micmic/ozad067.351",
+      "source": "https://openalex.org/W4385071722",
+      "countries": [
+        "US"
+      ],
+      "targets": [
+        "W4308194811"
+      ]
+    },
+    {
+      "title": "A generalized $ k $-means problem for clustering and an ADMM-based $ k $-means algorithm",
+      "year": 2023,
+      "publication": "https://doi.org/10.3934/jimo.2023157",
+      "source": "https://openalex.org/W4389674428",
+      "countries": [
+        "CN"
+      ],
+      "targets": [
+        "W4385072883"
+      ]
+    },
+    {
+      "title": "Chemical short-range order dependence of micromechanical behavior in CoCrNi medium-entropy alloy studied by atomic simulations",
+      "year": 2023,
+      "publication": "https://doi.org/10.1016/j.jallcom.2023.172002",
+      "source": "https://openalex.org/W4386385460",
+      "countries": [
+        "CN"
+      ],
+      "targets": [
+        "W4308194811"
+      ]
+    },
+    {
+      "title": "Chemical short-range order in complex concentrated alloys",
+      "year": 2023,
+      "publication": "https://doi.org/10.1557/s43577-023-00575-8",
+      "source": "https://openalex.org/W4385555669",
+      "countries": [
+        "US"
+      ],
+      "targets": [
+        "W4308194811"
+      ]
+    },
+    {
+      "title": "Compositional inhomogeneity and its effect on the hardness of nanostructured refractory high-entropy alloys",
+      "year": 2023,
+      "publication": "https://doi.org/10.1016/j.matchar.2023.113563",
+      "source": "https://openalex.org/W4389805474",
+      "countries": [
+        "US"
+      ],
+      "targets": [
+        "W4308194811"
+      ]
+    },
+    {
+      "title": "Compositional variations in highly active PtSn/Al2O3 catalysts derived from molecular complexes",
+      "year": 2023,
+      "publication": "https://doi.org/10.1016/j.apcatb.2023.123285",
+      "source": "https://openalex.org/W4386797658",
+      "countries": [
+        "CN",
+        "SG",
+        "US"
+      ],
+      "targets": [
+        "W4321375092"
+      ]
+    },
+    {
+      "title": "Crack tip dislocation activity in refractory high-entropy alloys",
+      "year": 2023,
+      "publication": "https://doi.org/10.1016/j.ijmecsci.2023.108753",
+      "source": "https://openalex.org/W4386790334",
+      "countries": [
+        "CN",
+        "HK",
+        "SG",
+        "US"
+      ],
+      "targets": [
+        "W4308194811"
+      ]
+    },
+    {
+      "title": "Deformation Defects Characterization in Short-range Ordered CrCoNi using Fast Electron Detectors and 4D-STEM",
+      "year": 2023,
+      "publication": "https://doi.org/10.1093/micmic/ozad067.113",
+      "source": "https://openalex.org/W4385071739",
+      "countries": [
+        "US"
+      ],
+      "targets": [
+        "W4308194811"
+      ]
+    },
+    {
+      "title": "Density Functional Study of Atomic Arrangements in Crmnfeconi High-Entropy Alloy and Their Impact on Vacancy Formation Energy and Segregation",
+      "year": 2023,
+      "publication": "https://doi.org/10.1016/j.commatsci.2023.112456",
+      "source": "https://openalex.org/W4386261897",
+      "countries": [
+        "EE",
+        "US"
+      ],
+      "targets": [
+        "W4308194811"
+      ]
+    },
+    {
+      "title": "Detection and impact of short-range order in medium/high-entropy alloys",
+      "year": 2023,
+      "publication": "https://doi.org/10.1016/j.isci.2023.106209",
+      "source": "https://openalex.org/W4321378527",
+      "countries": [
+        "CA"
+      ],
+      "targets": [
+        "W4308194811"
+      ]
+    },
+    {
+      "title": "Enhanced properties of a novel medium-entropy alloy base diamond composite by introducing coherent L12 phase at interface",
+      "year": 2023,
+      "publication": "https://doi.org/10.1016/j.jallcom.2023.172579",
+      "source": "https://openalex.org/W4387784677",
+      "countries": [
+        "CN"
+      ],
+      "targets": [
+        "W4308194811"
+      ]
+    },
+    {
+      "title": "Enhancing properties of high-entropy alloys via manipulation of local chemical ordering",
+      "year": 2023,
+      "publication": "https://doi.org/10.1016/j.jmst.2023.10.003",
+      "source": "https://openalex.org/W4387745656",
+      "countries": [
+        "CN"
+      ],
+      "targets": [
+        "W4308194811"
+      ]
+    },
+    {
+      "title": "Extending 4D-STEM to Defect and Short-range Ordering Analysis: Principles, Methodology and Applications",
+      "year": 2023,
+      "publication": "https://doi.org/10.1093/micmic/ozad067.112",
+      "source": "https://openalex.org/W4385071777",
+      "countries": [
+        "US"
+      ],
+      "targets": [
+        "W4308194811"
+      ]
+    },
+    {
+      "title": "Extra electron reflections in concentrated alloys do not necessitate short-range order",
+      "year": 2023,
+      "publication": "https://doi.org/10.1038/s41563-023-01570-9",
+      "source": "https://openalex.org/W4385403822",
+      "countries": [
+        "US"
+      ],
+      "targets": [
+        "W4308194811"
+      ]
+    },
+    {
+      "title": "First-Principles Calculations of Short-Range Order due to Magnetic Frustration in High and Medium Entropy Alloys",
+      "year": 2023,
+      "publication": "https://doi.org/10.5940/jcrsj.65.183",
+      "source": "https://openalex.org/W4386448755",
+      "countries": [
+        "JP"
+      ],
+      "targets": [
+        "W4308194811"
+      ]
+    },
+    {
+      "title": "Fluctuation Component Analysis-based K-Means Clustering in 4D-STEM of Heterogeneous Materials",
+      "year": 2023,
+      "publication": "https://doi.org/10.1093/micmic/ozad067.339",
+      "source": "https://openalex.org/W4385072883",
+      "countries": [
+        "US"
+      ],
+      "targets": [
+        "W4286698090"
+      ]
+    },
+    {
+      "title": "Nanosecond pulsed laser-driven formation of novel multimetallic nanostructures",
+      "year": 2023,
+      "publication": "https://openalex.org/W7110687375",
+      "source": "https://openalex.org/W7110687375",
+      "countries": [
+        "US"
+      ],
+      "targets": [
+        "W4308194811"
+      ]
+    },
+    {
+      "title": "On the origin of diffuse intensities in fcc electron diffraction patterns",
+      "year": 2023,
+      "publication": "https://doi.org/10.1038/s41586-023-06530-6",
+      "source": "https://openalex.org/W4387949306",
+      "countries": [
+        "BR",
+        "US"
+      ],
+      "targets": [
+        "W4308194811"
+      ]
+    },
+    {
+      "title": "Optical Nonlinearity Enabled Super‐Resolved Multiplexing Microscopy",
+      "year": 2023,
+      "publication": "https://doi.org/10.1002/adma.202308844",
+      "source": "https://openalex.org/W4388772164",
+      "countries": [
+        "AU",
+        "CN"
+      ],
+      "targets": [
+        "W4385753749"
+      ]
+    },
+    {
+      "title": "Orientation dependence of the effect of short-range ordering on the plastic deformation of a medium entropy alloy",
+      "year": 2023,
+      "publication": "https://doi.org/10.1016/j.msea.2023.145309",
+      "source": "https://openalex.org/W4381486023",
+      "countries": [
+        "RU",
+        "TR",
+        "US"
+      ],
+      "targets": [
+        "W4308194811"
+      ]
+    },
+    {
+      "title": "Quantitative Description of Metal Center Organization and Interactions in Single‐Atom Catalysts",
+      "year": 2023,
+      "publication": "https://doi.org/10.1002/adma.202307991",
+      "source": "https://openalex.org/W4387080827",
+      "countries": [
+        "CH",
+        "ES",
+        "SG"
+      ],
+      "targets": [
+        "W4385753749"
+      ]
+    },
+    {
+      "title": "Quantitative three-dimensional imaging of chemical short-range order via machine learning enhanced atom probe tomography",
+      "year": 2023,
+      "publication": "https://doi.org/10.1038/s41467-023-43314-y",
+      "source": "https://openalex.org/W4388724282",
+      "countries": [
+        "CN",
+        "DE",
+        "GB",
+        "US"
+      ],
+      "targets": [
+        "W4308194811"
+      ]
+    },
+    {
+      "title": "Robust and Bifunctional Electrodeposited NiCoCr Ternary Alloy for Alkaline Water Electrolysis",
+      "year": 2023,
+      "publication": "https://doi.org/10.1002/aesr.202300133",
+      "source": "https://openalex.org/W4388972358",
+      "countries": [
+        "FR"
+      ],
+      "targets": [
+        "W4308194811"
+      ]
+    },
+    {
+      "title": "Short-range-ordering strengthening and the evolution of dislocation-nucleation modes in an Fe40Mn20Cr20Ni20 high-entropy alloy",
+      "year": 2023,
+      "publication": "https://doi.org/10.1016/j.msea.2023.145038",
+      "source": "https://openalex.org/W4364376620",
+      "countries": [
+        "CN",
+        "US"
+      ],
+      "targets": [
+        "W4308194811"
+      ]
+    },
+    {
+      "title": "Sub-Ångstrom-scale structural variations in high-entropy oxides",
+      "year": 2023,
+      "publication": "https://doi.org/10.1039/d3nr05176e",
+      "source": "https://openalex.org/W4388552845",
+      "countries": [
+        "CN"
+      ],
+      "targets": [
+        "W4308194811"
+      ]
+    },
+    {
+      "title": "The effect of spin-polarization, atomic ordering and charge transfer on the stability of CoCrNi medium entropy alloy",
+      "year": 2023,
+      "publication": "https://doi.org/10.1016/j.matchemphys.2023.127783",
+      "source": "https://openalex.org/W4366212454",
+      "countries": [
+        "CZ"
+      ],
+      "targets": [
+        "W4308194811"
+      ]
+    },
+    {
+      "title": "Transition metal ordering in high voltage spinel LiNi0.5-xMn1.5+xO4 : A multi-scale approach down to nanometer scale",
+      "year": 2023,
+      "publication": "https://doi.org/10.70675/466c1a85z280ez4e27zbdc1z6e665343074d",
+      "source": "https://openalex.org/W7151960156",
+      "countries": [
+        "FR"
+      ],
+      "targets": [
+        "W4385071777"
+      ]
+    },
+    {
+      "title": "Understanding and leveraging short-range order in compositionally complex alloys",
+      "year": 2023,
+      "publication": "https://doi.org/10.1557/s43577-023-00591-8",
+      "source": "https://openalex.org/W4388823106",
+      "countries": [
+        "AU",
+        "IL",
+        "US"
+      ],
+      "targets": [
+        "W4308194811"
+      ]
+    },
+    {
+      "title": "Understanding non-stochiometric deposition of multi-principal elemental NiCoCr thin films",
+      "year": 2023,
+      "publication": "https://doi.org/10.1016/j.apsusc.2023.157011",
+      "source": "https://openalex.org/W4324364349",
+      "countries": [
+        "US"
+      ],
+      "targets": [
+        "W4308194811"
+      ]
+    },
+    {
+      "title": "Chemical domain structure and its formation kinetics in CrCoNi medium-entropy alloy",
+      "year": 2022,
+      "publication": "https://doi.org/10.1016/j.actamat.2022.118314",
+      "source": "https://openalex.org/W4293685750",
+      "countries": [
+        "JP"
+      ],
+      "targets": [
+        "W4308194811"
+      ]
+    },
+    {
+      "title": "Retainable short-range order effects on the strength and toughness of NbMoTaW refractory high-entropy alloys",
+      "year": 2022,
+      "publication": "https://doi.org/10.1016/j.intermet.2022.107707",
+      "source": "https://openalex.org/W4293708669",
+      "countries": [
+        "SG"
+      ],
+      "targets": [
+        "W4308194811"
+      ]
+    }
+  ]
+}

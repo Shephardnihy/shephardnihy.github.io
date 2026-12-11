@@ -1,7 +1,9 @@
 ---
 title: "Alaska Winter 2021"
 date: 2024-03-01
-type: "gallery"
+description: A winter road trip between Anchorage and Fairbanks.
+aliases:
+  - /gallery/alaska-2021/
 thumbnailImagePosition: left
 thumbnailImage: https://res.cloudinary.com/dy546o9j1/image/upload/v1693273587/Images/DSCF5636_oqw51t.jpg
 gallery:

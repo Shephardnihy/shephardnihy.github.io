@@ -1,7 +1,9 @@
 ---
 title: "Tennessee"
 date: 2024-03-01
-type: "gallery"
+description: Photographs from my years working at Oak Ridge National Laboratory.
+aliases:
+  - /gallery/tennessee/
 thumbnailImagePosition: left
 thumbnailImage: https://res.cloudinary.com/dy546o9j1/image/upload/v1710215415/Tennessee/DSCF5430_gaahqr.jpg
 gallery:

@@ -1,0 +1,43 @@
+{{ partial "head.html" . }}
+  <body>
+    {{- if or .IsHome .IsSection }}
+      <link rel="stylesheet" href="{{ "css/portfolio.css" | relURL }}">
+    {{- end }}
+    <div id="blog">
+      {{ partial "header.html" . }}
+      {{ partial "sidebar.html" . }}
+      <main id="main" data-behavior="{{ .Scratch.Get "sidebarBehavior" }}">
+        <article class="post" id="top">
+          {{ partial "post/header.html" . }}
+          <div class="post-content markdown">
+            <div class="main-content-wrap">
+              {{ .Content }}
+              {{- $cards := .RegularPages }}
+              {{- if .IsHome }}
+                {{- $cards = slice }}
+                {{- range slice "/research" "/photography" "/about" }}
+                  {{- with site.GetPage . }}{{ $cards = $cards | append . }}{{ end }}
+                {{- end }}
+              {{- end }}
+              {{- if and (or .IsHome .IsSection) $cards }}
+                <div class="portfolio-cards">
+                  {{- range $cards }}
+                    <a class="portfolio-card" href="{{ .RelPermalink }}">
+                      {{- if not $.IsHome }}
+                        {{- with .Params.thumbnailimage }}<img src="{{ . }}" alt="" loading="lazy" decoding="async">{{ end }}
+                      {{- end }}
+                      <div class="portfolio-card-content">
+                        <h2>{{ .Title }}</h2>
+                        <p>{{ .Description }}</p>
+                      </div>
+                    </a>
+                  {{- end }}
+                </div>
+              {{- end }}
+            </div>
+          </div>
+        </article>
+        {{ partial "footer.html" . }}
+      </main>
+    </div>
+{{ partial "foot.html" . }}

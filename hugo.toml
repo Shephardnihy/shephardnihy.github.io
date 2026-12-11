@@ -29,7 +29,6 @@ canonifyurls = true
   tag = "tags"
   category = "categories"
   archive = "archives"
-  about = "about"
   images = "images"
   
 
@@ -75,40 +74,22 @@ canonifyurls = true
   url = "/"
 [[menu.main]]
   weight = 2
-  identifier = "categories"
-  name = "Categories"
-  pre = "<i class=\"sidebar-button-icon fas fa-lg fa-bookmark\" aria-hidden=\"true\"></i>"
-  url = "/categories"
+  identifier = "research"
+  name = "Research"
+  pre = "<i class=\"sidebar-button-icon fas fa-lg fa-microscope\" aria-hidden=\"true\"></i>"
+  url = "/research/"
 [[menu.main]]
   weight = 3
-  identifier = "gallery"
-  name = "Gallery"
+  identifier = "photography"
+  name = "Photography"
   pre = "<i class=\"sidebar-button-icon fas fa-lg fa-camera\" aria-hidden=\"true\"></i>"
-  url = "/gallery"
+  url = "/photography/"
 [[menu.main]]
   weight = 4
-  identifier = "tags"
-  name = "Tags"
-  pre = "<i class=\"sidebar-button-icon fas fa-lg fa-tags\" aria-hidden=\"true\"></i>"
-  url = "/tags"
-[[menu.main]]
-  weight = 5
-  identifier = "archives"
-  name = "Archives"
-  pre = "<i class=\"sidebar-button-icon fas fa-lg fa-archive\" aria-hidden=\"true\"></i>"
-  url = "/archives"
-[[menu.main]]
-  weight = 6
-  identifier = "aboutme"
+  identifier = "about"
   name = "About"
-  pre = "<i class=\"sidebar-button-icon fas fa-lg fa-question\" aria-hidden=\"true\"></i>"
-  url = "/aboutme"
-[[menu.main]]
-  weight = 7
-  identifier = "github"
-  name = "GitHub"
-  pre = "<i class=\"sidebar-button-icon fab fa-lg fa-github\" aria-hidden=\"true\"></i>"
-  url = "https://github.com/Shephardnihy"
+  pre = "<i class=\"sidebar-button-icon fas fa-lg fa-user\" aria-hidden=\"true\"></i>"
+  url = "/about/"
 
 [[menu.misc]]
   weight = 1
@@ -124,7 +105,7 @@ canonifyurls = true
   # -----------
   # Description
   # -----------
-  description = "Hugo tranquilpeak theme demo"
+  description = "Haoyang Ni’s research in electron microscopy and diffraction, and photography."
 
   # ------------------
   # Syntax highlighter
@@ -176,10 +157,6 @@ canonifyurls = true
   # 5: Display header bar on all screens and large sidebar is swiped on large screen
   # 6: Display header bar on all screens and medium sidebar is swiped
   sidebarBehavior = 1
-
-  # Customize link of author avatar in sidebar
-  #  [params.sidebar.profile]
-  #    url = "/#about"
 
   # -------------------
   # Media configuration
@@ -381,7 +358,10 @@ canonifyurls = true
   [params.header.rightLink]
     class = ""
     icon = ""
-    url = "/#about"
+    url = "/about/"
+
+  [params.sidebar.profile]
+    url = "/about/"
 
   # --------------------
   # Footer configuration

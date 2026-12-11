@@ -1,0 +1,111 @@
+{{- $isCitationMap := eq (.Get 0) "citations" -}}
+{{- $data := cond $isCitationMap site.Data.citations site.Data.collaborations -}}
+{{- $locations := $data.locations -}}
+{{- $works := $data.works -}}
+{{- $locationNames := dict -}}
+{{- range $locations }}{{ $locationNames = merge $locationNames (dict .code .name) }}{{ end -}}
+{{- $assets := "collaboration-map/" -}}
+{{- $leaflet := printf "%sleaflet-1.9.4/" $assets -}}
+{{- $years := slice -}}
+{{- range $works }}{{ $years = $years | append .year }}{{ end -}}
+<link rel="stylesheet" href="{{ printf "%sleaflet.css" $leaflet | relURL }}">
+<link rel="stylesheet" href="{{ printf "%smap.css" $assets | relURL }}">
+<div class="collaboration-atlas" data-atlas-kind="{{ cond $isCitationMap "citations" "coauthors" }}" data-world-url="{{ printf "%sworld.json" $assets | relURL }}">
+  {{- if $isCitationMap }}
+    <p class="atlas-intro">OpenAlex found {{ len $works }} distinct works that cited my research. Citing authors had documented affiliations in {{ len $locations }} countries and regions. Select one of my works to see where it was cited.</p>
+  {{- else }}
+    <p class="atlas-intro">Explore where my coauthors were affiliated when we published or presented our work. The map covers {{ len $works }} works and {{ len $locations }} countries and regions. <a href="{{ (site.GetPage "/research/citations").RelPermalink }}">See where this research was cited.</a></p>
+  {{- end }}
+
+  <div class="atlas-toolbar" hidden>
+    {{- if $isCitationMap }}
+      <label class="atlas-target">Cited work
+        <select>
+          <option value="">All cited works</option>
+          {{- range sort $data.targets "count" "desc" }}
+            <option value="{{ .id }}">{{ .count }} · {{ .title }}</option>
+          {{- end }}
+        </select>
+      </label>
+    {{- end }}
+    <div class="atlas-views" role="group" aria-label="Map view">
+      <button type="button" data-view="world">World</button>
+      <button type="button" data-view="americas">Americas</button>
+      <button type="button" data-view="europe">Europe</button>
+      {{- if $isCitationMap }}<button type="button" data-view="africa">Africa</button>{{- end }}
+      <button type="button" data-view="asiaPacific">Asia–Pacific</button>
+    </div>
+    <label class="atlas-year">{{ cond $isCitationMap "Citing year" "Year" }}
+      <select>
+        <option value="">All years</option>
+        {{- range (uniq $years) }}
+          <option value="{{ . }}">{{ . }}</option>
+        {{- end }}
+      </select>
+    </label>
+  </div>
+
+  <div class="atlas-map" role="region" aria-label="{{ cond $isCitationMap "Citing author affiliation map" "Coauthor affiliation map" }}" aria-describedby="atlas-map-help" hidden></div>
+  <div class="atlas-map-help" id="atlas-map-help" hidden>
+    <span>Drag to pan. Scroll, pinch, or use + and − to zoom.</span>
+    {{- if $isCitationMap }}
+      <span class="atlas-shade-key" aria-label="Darker shading represents more citing works">Fewer <span aria-hidden="true"></span> More citing works</span>
+    {{- end }}
+  </div>
+  <p class="atlas-map-error" role="status" hidden>The interactive map could not load. You can still filter the works below.</p>
+
+  <h2>{{ cond $isCitationMap "Citing works by affiliation location" "Works by affiliation location" }}</h2>
+  <ul class="atlas-locations">
+    {{- range $locations }}
+      <li><button type="button" data-location="{{ .code }}" data-lon="{{ .lon }}" data-lat="{{ .lat }}" aria-pressed="false" disabled><span>{{ .name }}</span><strong>{{ .count }}</strong></button></li>
+    {{- end }}
+  </ul>
+
+  <details class="atlas-method">
+    <summary>How the map was made</summary>
+    {{- if $isCitationMap }}
+    <p>This <a href="https://help.openalex.org/how-to/api-recipes/">OpenAlex citation snapshot</a> was collected on {{ $data.retrieved | time.Format "January 2, 2006" }}. It covers {{ len $data.targets }} of the {{ $data.totalTargets }} works on the <a href="{{ (site.GetPage "/research/collaborations").RelPermalink }}">coauthor map</a>. Two APS meeting abstracts have no matched OpenAlex record. The totals reflect citations indexed by OpenAlex.</p>
+    <p>Each citing work counts once per country or region represented in its authors’ recorded institutional affiliations. A work can count in multiple locations. The total includes self-citations and {{ $data.unmappedWorks }} citing works whose affiliation countries are unavailable. The map uses darker shading for more citing works in the current selection.</p>
+    <p>Map boundaries are from <a href="https://www.naturalearthdata.com/about/terms-of-use/">Natural Earth</a>.</p>
+    {{- else }}
+    <p>The Google Scholar citation export contained {{ $data.inputRows }} rows. {{ $data.mergedRows }} duplicate, preprint or cover entries were consolidated into their published works. Distinct conference contributions were retained.</p>
+    <p>Locations represent institutions listed for coauthors on each work, excluding Haoyang Ni. Each work counts once per location, even when several coauthors share that location. A work can count in more than one location. These records describe academic affiliations and do not establish anyone’s nationality or birthplace. Hong Kong is shown separately as an affiliation region.</p>
+    <p>Affiliation locations come from <a href="https://openalex.org/">OpenAlex</a> and <a href="https://meetings-archive.aps.org/">APS meeting records</a>. Publication metadata supplies full bylines where the citation export lists only the first authors. Map boundaries are from <a href="https://www.naturalearthdata.com/about/terms-of-use/">Natural Earth</a>.</p>
+    {{- end }}
+  </details>
+
+  <div class="atlas-results">
+    <h2>{{ cond $isCitationMap "Citing works" "Research works" }}</h2>
+    <button class="atlas-clear" type="button" hidden>Clear location</button>
+  </div>
+  <p class="atlas-result-count" role="status" aria-live="polite">{{ len $works }} {{ cond $isCitationMap "citing works" "works" }}</p>
+  <ul class="atlas-works">
+    {{- range $works }}
+      <li data-year="{{ .year }}"{{ if $isCitationMap }} data-targets="{{ delimit .targets " " }}"{{ end }}>
+        <p class="atlas-work-title"><a href="{{ .publication }}">{{ .title }}</a></p>
+        <p class="atlas-work-meta">{{ .year }} <span aria-hidden="true">·</span> <a href="{{ .source }}">Affiliation source</a></p>
+        {{- if $isCitationMap }}
+          <p class="atlas-work-meta">
+            {{- range $index, $code := .countries }}{{ if $index }}, {{ end }}<span data-country="{{ $code }}">{{ index $locationNames $code }}</span>
+            {{- else }}Affiliation country unavailable{{ end -}}
+          </p>
+        {{- else }}
+        <details>
+          <summary>Coauthor affiliations</summary>
+          <dl>
+          {{- range $code, $authors := .affiliations }}
+            {{- $location := index (where $locations "code" $code) 0 }}
+            <dt>{{ $location.name }}</dt>
+            <dd data-country="{{ $code }}">{{ delimit $authors ", " }}</dd>
+          {{- end }}
+          </dl>
+        </details>
+        {{- end }}
+      </li>
+    {{- end }}
+  </ul>
+  {{- if $isCitationMap }}<button class="atlas-more" type="button" hidden>Show more citing works</button>{{ end }}
+
+</div>
+<script defer src="{{ printf "%sleaflet.js" $leaflet | relURL }}"></script>
+<script defer src="{{ printf "%smap.js" $assets | relURL }}"></script>

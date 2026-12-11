@@ -1,0 +1,597 @@
+{
+  "inputRows": 35,
+  "mergedRows": 4,
+  "locations": [
+    {
+      "name": "United States",
+      "lon": -99,
+      "lat": 39,
+      "code": "US",
+      "count": 31
+    },
+    {
+      "name": "Australia",
+      "lon": 134,
+      "lat": -25,
+      "code": "AU",
+      "count": 3
+    },
+    {
+      "name": "Canada",
+      "lon": -107,
+      "lat": 58,
+      "code": "CA",
+      "count": 2
+    },
+    {
+      "name": "China",
+      "lon": 103,
+      "lat": 36,
+      "code": "CN",
+      "count": 1
+    },
+    {
+      "name": "Hong Kong",
+      "lon": 114.17,
+      "lat": 22.32,
+      "code": "HK",
+      "count": 1
+    },
+    {
+      "name": "South Korea",
+      "lon": 127.9,
+      "lat": 36.5,
+      "code": "KR",
+      "count": 1
+    },
+    {
+      "name": "United Kingdom",
+      "lon": -3,
+      "lat": 55,
+      "code": "GB",
+      "count": 1
+    }
+  ],
+  "works": [
+    {
+      "year": 2026,
+      "title": "Advancing Liquid Helium Electron Microscopy for Quantum Materials",
+      "publication": "https://doi.org/10.1093/mam/ozag053.771",
+      "source": "https://openalex.org/W7171402033",
+      "affiliations": {
+        "CA": [
+          "Ismail El Baggari"
+        ],
+        "US": [
+          "Ismail El Baggari",
+          "Maya Gates",
+          "Miaofang Chi",
+          "Nishkarsh Agarwal",
+          "Robert Hovden",
+          "Sang-Wook Cheong",
+          "Suk Hyun Sung",
+          "Yang Zhang"
+        ]
+      }
+    },
+    {
+      "year": 2026,
+      "title": "Atomistic Insights into Magnetostriction Enhancement in Boron-doped Fe80Ga20 Thin Film",
+      "publication": "https://doi.org/10.1093/mam/ozag053.791",
+      "source": "https://openalex.org/W7171407598",
+      "affiliations": {
+        "AU": [
+          "Jian‐Min Zuo"
+        ],
+        "US": [
+          "Axel Hoffman",
+          "Jian‐Min Zuo",
+          "Miaofang Chi",
+          "Zhixin Zhang"
+        ]
+      }
+    },
+    {
+      "year": 2026,
+      "title": "Engineering Magnetoelastic Coupling in Boron Doped Fe80Ga20 Thin Films for Surface Acoustic Wave Devices",
+      "publication": "https://meetings-archive.aps.org/smt/2026/mar-y39/3/",
+      "source": "https://meetings-archive.aps.org/smt/2026/mar-y39/3/",
+      "affiliations": {
+        "US": [
+          "Axel F Hoffmann",
+          "Jian-Min Zuo",
+          "Jinho Lim",
+          "Zhixin Zhang"
+        ]
+      }
+    },
+    {
+      "year": 2026,
+      "title": "Mesoscale Magnetostructural Phase Separation in Fe‐deficient Fe5GeTe2",
+      "publication": "https://doi.org/10.1002/adma.202515150",
+      "source": "https://openalex.org/W7117324798",
+      "affiliations": {
+        "AU": [
+          "Jian‐Min Zuo"
+        ],
+        "US": [
+          "Andrew F. May",
+          "Eric R. Hoglund",
+          "Jian‐Min Zuo",
+          "Jordan A. Hachtel",
+          "Lijun Wu",
+          "Miaofang Chi",
+          "Yimei Zhu"
+        ]
+      }
+    },
+    {
+      "year": 2026,
+      "title": "Revealing Symmetry-Breaking CDW Domains in LuNb6Sn6 by Liquid Helium Cryogenic 4D-STEM",
+      "publication": "https://doi.org/10.1093/mam/ozag053.854",
+      "source": "https://openalex.org/W7171434117",
+      "affiliations": {
+        "US": [
+          "Brenden R. Ortiz",
+          "H. Miao",
+          "Hsin‐Yun Chao",
+          "Ismail El Baggari",
+          "Maya Gates",
+          "Miaofang Chi",
+          "Nishkarsh Agarwal",
+          "Robert Hovden",
+          "Suk Hyun Sung",
+          "Yang Zhang",
+          "Young-Hoon Kim"
+        ]
+      }
+    },
+    {
+      "year": 2026,
+      "title": "Sub-Angstrom TEM by Ultra-Cold Liquid Helium Multiplatform Sample Holder",
+      "publication": "https://doi.org/10.1093/mam/ozag053.331",
+      "source": "https://openalex.org/W7171429931",
+      "affiliations": {
+        "CA": [
+          "Ismail El Baggari"
+        ],
+        "GB": [
+          "Geri Topore",
+          "Mariana Palos",
+          "Michele Conroy",
+          "Noah Schnitzer"
+        ],
+        "US": [
+          "Alexander Reifsnyder",
+          "Andrew R. Lupini",
+          "Hsin‐Yun Joy Chao",
+          "Ismail El Baggari",
+          "Maya Gates",
+          "Miaofang Chi",
+          "Nishkarsh Agarwal",
+          "Robert Hovden",
+          "Suk Hyun Sung",
+          "Yang Zhang",
+          "Young-Hoon Kim"
+        ]
+      }
+    },
+    {
+      "year": 2026,
+      "title": "Topologically compensated polar skyrmions in twisted oxide membranes",
+      "publication": "https://arxiv.org/abs/2611.36781",
+      "source": "https://openalex.org/W7241600773",
+      "affiliations": {
+        "US": [
+          "Eli Rodrigues",
+          "Haozhi Sha",
+          "Harrison Walker",
+          "Jianwei Miao",
+          "Miaofang Chi",
+          "R. Ramesh",
+          "Reza Ghanbari",
+          "Ruijuan Xu",
+          "Sokrates T. Pantelides",
+          "Young-Hoon Kim"
+        ]
+      }
+    },
+    {
+      "year": 2025,
+      "title": "Controllable doping for tunable and multimodal emission in ZnS-based mechanoluminescent nanocrystals",
+      "publication": "https://doi.org/10.1021/acs.nanolett.5c03084",
+      "source": "https://openalex.org/W4412461231",
+      "affiliations": {
+        "US": [
+          "Hwangsun Kim",
+          "Jin Nam",
+          "Lu Jin",
+          "Miaofang Chi",
+          "Qifa Zhou",
+          "Yadong Yin",
+          "Yushun Zeng",
+          "Zhongxiang Wang"
+        ]
+      }
+    },
+    {
+      "year": 2025,
+      "title": "Incommensurate transverse peierls transition and signature of chiral charge density wave in EuAl4",
+      "publication": "https://doi.org/10.1038/s41467-025-65374-y",
+      "source": "https://openalex.org/W4416594254",
+      "affiliations": {
+        "CN": [
+          "Haoxiang Li",
+          "Tiantian Zhang"
+        ],
+        "HK": [
+          "Xi Dai"
+        ],
+        "US": [
+          "A. H. Said",
+          "Andrew F. May",
+          "C. S. Nelson",
+          "Fazhi Yang",
+          "G. Fabbris",
+          "Haoxiang Li",
+          "Ho Nyung Lee",
+          "Hu Miao",
+          "Jian‐Min Zuo",
+          "Kaifa Luo",
+          "Liuyan Zhao",
+          "Lucas Lindsay",
+          "Miaofang Chi",
+          "Michael A. McGuire",
+          "P. M. Lozano",
+          "Rinkle Juneja",
+          "Weizhe Zhang",
+          "William R. Meier",
+          "Xiaoyu Guo"
+        ]
+      }
+    },
+    {
+      "year": 2025,
+      "title": "Magnetic Phase Diagram of 2D Magnet Fe5–x GeTe2 Revealed by Cryogenic Lorentz 4D-STEM",
+      "publication": "https://doi.org/10.1021/acs.nanolett.5c02690",
+      "source": "https://openalex.org/W4414413756",
+      "affiliations": {
+        "AU": [
+          "Jian‐Min Zuo"
+        ],
+        "US": [
+          "Andrew F. May",
+          "Fehmi Sami Yasin",
+          "Jian‐Min Zuo",
+          "Miaofang Chi"
+        ]
+      }
+    },
+    {
+      "year": 2025,
+      "title": "Magnetostriction and temperature dependent Gilbert damping in boron doped Fe 80 Ga 20 thin films",
+      "publication": "https://doi.org/10.1103/qmw6-wtm8",
+      "source": "https://openalex.org/W4412631094",
+      "affiliations": {
+        "US": [
+          "Axel Hoffmann",
+          "Jian‐Min Zuo",
+          "Jinho Lim",
+          "Zhixin Zhang"
+        ]
+      }
+    },
+    {
+      "year": 2025,
+      "title": "Quantitative phase retrieval and characterization of magnetic nanostructures via Lorentz (scanning) transmission electron microscopy",
+      "publication": "https://doi.org/10.1088/1361-648x/adc6e3",
+      "source": "https://openalex.org/W4408932840",
+      "affiliations": {
+        "US": [
+          "Amanda K. Petford-Long",
+          "Charudatta Phatak",
+          "Colin Ophus",
+          "Georgios Varnavides",
+          "Kayna Lee Mendoza",
+          "Miaofang Chi"
+        ]
+      }
+    },
+    {
+      "year": 2024,
+      "title": "4D-STEM mapping of nanocrystal reaction dynamics and heterogeneity in a graphene liquid cell",
+      "publication": "https://doi.org/10.1021/acs.nanolett.3c05015",
+      "source": "https://openalex.org/W4393161921",
+      "affiliations": {
+        "US": [
+          "Chang Liu",
+          "Jian‐Min Zuo",
+          "Oliver Lin",
+          "Qian Chen",
+          "Saran Pidaparthy",
+          "Zhiheng Lyu"
+        ]
+      }
+    },
+    {
+      "year": 2024,
+      "title": "Evaluation of Phase Reconstruction Techniques in Quantitatively Analyzing Nanoscale Magnetic Materials",
+      "publication": "https://doi.org/10.1093/mam/ozae044.503",
+      "source": "https://openalex.org/W4401005466",
+      "affiliations": {
+        "US": [
+          "Amanda K. Petford-Long",
+          "Charudatta Phatak",
+          "Colin Ophus",
+          "Georgios Varnavides",
+          "Kayna Lee Mendoza",
+          "Miaofang Chi"
+        ]
+      }
+    },
+    {
+      "year": 2024,
+      "title": "Integration of Machine-Learned Force Fields for Phonon DOS in Nanoscale Heterostructures",
+      "publication": "https://doi.org/10.1093/mam/ozae044.212",
+      "source": "https://openalex.org/W4401006734",
+      "affiliations": {
+        "US": [
+          "Abdullah Mamun",
+          "Asif Khan",
+          "De‐Liang Bao",
+          "Eric R. Hoglund",
+          "Harrison Walker",
+          "Jefferey S. Baxter",
+          "Jordan A. Hachtel",
+          "Joshua David Caldwell",
+          "Md Kamal Hussain",
+          "Patrick E. Hopkins",
+          "Sokrates T. Pantelides"
+        ]
+      }
+    },
+    {
+      "year": 2024,
+      "title": "Nonequivalent atomic vibrations at interfaces in a polar superlattice",
+      "publication": "https://doi.org/10.1002/adma.202402925",
+      "source": "https://openalex.org/W4396746858",
+      "affiliations": {
+        "US": [
+          "Abdullah Mamun",
+          "Asif Khan",
+          "De‐Liang Bao",
+          "Eric R. Hoglund",
+          "Harrison Walker",
+          "Jefferey S. Baxter",
+          "Jordan A. Hachtel",
+          "Joshua David Caldwell",
+          "Kamal Hussain",
+          "Patrick E. Hopkins",
+          "Sokrates T. Pantelides"
+        ]
+      }
+    },
+    {
+      "year": 2024,
+      "title": "Probing Structural and Chemical Short-Range Ordering in Fe5-xGeTe2 using 4D-STEM and EELS",
+      "publication": "https://doi.org/10.1093/mam/ozae044.752",
+      "source": "https://openalex.org/W4401005709",
+      "affiliations": {
+        "US": [
+          "Andrew F. May",
+          "Jian‐Min Zuo",
+          "Miaofang Chi"
+        ]
+      }
+    },
+    {
+      "year": 2024,
+      "title": "Real-space visualization of atomic displacements in a long-wavelength charge density wave using cryogenic 4D-STEM",
+      "publication": "https://doi.org/10.1103/physrevmaterials.8.104414",
+      "source": "https://openalex.org/W4403888133",
+      "affiliations": {
+        "US": [
+          "Andrew F. May",
+          "Brian C. Sales",
+          "H. Miao",
+          "Jian‐Min Zuo",
+          "Miaofang Chi",
+          "William R. Meier"
+        ]
+      }
+    },
+    {
+      "year": 2024,
+      "title": "Revealing Vibrational Nonequivalence at Interfaces in Polar Heterostructures using STEM-EELS and DFT",
+      "publication": "https://meetings-archive.aps.org/mar/2024/d04/4",
+      "source": "https://meetings-archive.aps.org/mar/2024/d04/4",
+      "affiliations": {
+        "US": [
+          "Asif Khan",
+          "Deliang Bao",
+          "Eric Hoglund",
+          "Harrison Walker",
+          "Jefferey Baxter",
+          "Jordan Hachtel",
+          "Kamal Hussain",
+          "Patrick Hopkins",
+          "Sokrates Pantelides"
+        ]
+      }
+    },
+    {
+      "year": 2024,
+      "title": "Understanding Phase Transitions in 2D van der Waals Materials via Atomic-Scale Cryogenic STEM",
+      "publication": "https://doi.org/10.1093/mam/ozae044.776",
+      "source": "https://openalex.org/W4401005751",
+      "affiliations": {
+        "US": [
+          "Elizaveta Tiukalova",
+          "Joy Chao",
+          "Miaofang Chi"
+        ]
+      }
+    },
+    {
+      "year": 2023,
+      "title": "Electron microscopy of electrochemical degradation in energy materials across multiple length scales: challenges and opportunities",
+      "publication": "https://doi.org/10.1093/micmic/ozad067.651",
+      "source": "https://openalex.org/W4385073245",
+      "affiliations": {
+        "US": [
+          "Daniel P. Abraham",
+          "Hanyu Hou",
+          "Jian‐Min Zuo",
+          "Robert Busch",
+          "Saran Pidaparthy"
+        ]
+      }
+    },
+    {
+      "year": 2023,
+      "title": "Extending 4D-STEM to Defect and Short-range Ordering Analysis: Principles, Methodology and Applications",
+      "publication": "https://doi.org/10.1093/micmic/ozad067.112",
+      "source": "https://openalex.org/W4385071777",
+      "affiliations": {
+        "US": [
+          "Haw-Wen Hsiao",
+          "Hsu-Chih Ni",
+          "Jian‐Min Zuo",
+          "Jiong Zhang",
+          "Kaijun Yin",
+          "Renliang Yuan",
+          "Robert Busch"
+        ]
+      }
+    },
+    {
+      "year": 2023,
+      "title": "Fluctuation cepstral scanning transmission electron microscopy of mixed-phase amorphous materials",
+      "publication": "https://doi.org/10.1016/j.ultramic.2023.113718",
+      "source": "https://openalex.org/W4323980256",
+      "affiliations": {
+        "US": [
+          "Daniel P. Abraham",
+          "Hanyu Hou",
+          "Jian‐Min Zuo",
+          "Saran Pidaparthy"
+        ]
+      }
+    },
+    {
+      "year": 2023,
+      "title": "Fluctuation component analysis-based K-means clustering in 4D-STEM of heterogeneous materials",
+      "publication": "https://doi.org/10.1093/micmic/ozad067.339",
+      "source": "https://openalex.org/W4385072883",
+      "affiliations": {
+        "US": [
+          "Hanyu Hou",
+          "Jian‐Min Zuo",
+          "Saran Pidaparthy"
+        ]
+      }
+    },
+    {
+      "year": 2023,
+      "title": "Imaging Modulated Structure in EuAl4 using Cryogenic 4D-STEM",
+      "publication": "https://doi.org/10.1093/micmic/ozad067.885",
+      "source": "https://openalex.org/W4385055330",
+      "affiliations": {
+        "US": [
+          "Jian‐Min Zuo",
+          "Miaofang Chi"
+        ]
+      }
+    },
+    {
+      "year": 2023,
+      "title": "Quantifying atomically dispersed catalysts using deep learning assisted microscopy",
+      "publication": "https://doi.org/10.1021/acs.nanolett.3c01892",
+      "source": "https://openalex.org/W4385753749",
+      "affiliations": {
+        "US": [
+          "Guannan Zhang",
+          "Jacob Smith",
+          "Jian‐Min Zuo",
+          "Lili Ju",
+          "Miaofang Chi",
+          "Michael J. Zachman",
+          "Xinyi Wu",
+          "Zhenyao Wu"
+        ]
+      }
+    },
+    {
+      "year": 2023,
+      "title": "Selective Catalytic Behavior Induced by Crystal‐Phase Transformation in Well‐Defined Bimetallic Pt‐Sn Nanocrystals",
+      "publication": "https://doi.org/10.1002/smll.202207956",
+      "source": "https://openalex.org/W4321375092",
+      "affiliations": {
+        "US": [
+          "Amani M. Ebrahim",
+          "Baraa Werghi",
+          "Liheng Wu",
+          "Matteo Cargnello",
+          "Miaofang Chi",
+          "Simon R. Bare"
+        ]
+      }
+    },
+    {
+      "year": 2022,
+      "title": "Data-driven electron-diffraction approach reveals local short-range ordering in CrCoNi with ordering effects",
+      "publication": "https://doi.org/10.1038/s41467-022-34335-0",
+      "source": "https://openalex.org/W4308194811",
+      "affiliations": {
+        "US": [
+          "Haw-Wen Hsiao",
+          "Jian‐Min Zuo",
+          "Jonathan D. Poplawsky",
+          "Ke An",
+          "Peter Kaehuei Liaw",
+          "Rui Feng"
+        ]
+      }
+    },
+    {
+      "year": 2022,
+      "title": "Fluctuation Cepstral STEM for Imaging Disordered Materials",
+      "publication": "https://doi.org/10.1017/s1431927622002495",
+      "source": "https://openalex.org/W4286698090",
+      "affiliations": {
+        "US": [
+          "Daniel P. Abraham",
+          "Hanyu Hou",
+          "Jian‐Min Zuo",
+          "Saran Pidaparthy"
+        ]
+      }
+    },
+    {
+      "year": 2022,
+      "title": "Optimizing STEM Imaging Conditions Towards Reliable Representation of Single Atom Catalysts",
+      "publication": "https://doi.org/10.1017/s143192762200825x",
+      "source": "https://openalex.org/W4286471596",
+      "affiliations": {
+        "US": [
+          "Jian‐Min Zuo",
+          "Miaofang Chi"
+        ]
+      }
+    },
+    {
+      "year": 2021,
+      "title": "Compressed Sensing Inspired Line Feature Detection for In-Situ Transmission Electron Microscopy",
+      "publication": "https://doi.org/10.1017/s1431927621007996",
+      "source": "https://openalex.org/W3190289878",
+      "affiliations": {
+        "KR": [
+          "Aram Yoon"
+        ],
+        "US": [
+          "Jian‐Min Zuo"
+        ]
+      }
+    }
+  ]
+}
